@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biotipo Primavera — Lilas Marias | Asesoría de Imagen</title>
+
+  <link rel="icon" href="assets/img/adorno-hojas-1.ico" type="image/x-icon" />
+  <link rel="shortcut icon" href="assets/img/adorno-hojas-1.ico" type="image/x-icon" />
+
+  <!-- Tailwind CSS para estructura y responsividad -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Tipografías Editoriales: Playfair Display, Good Vibes y Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Good+Vibes&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+
+  <script>
+    // Definir el respaldo de imágenes en el <head> para que exista antes de que carguen las etiquetas <img>
+    window.manejarErrorImagen = function(imgElement, rutaEsperada) {
+      if (!imgElement || imgElement.dataset.fallbackApplied) return;
+      imgElement.dataset.fallbackApplied = "true";
+      imgElement.src = "https://placehold.co/600x400/F5F0E8/6B3FA0?text=Colocar+archivo:+" + encodeURIComponent(rutaEsperada);
+    };
+  </script>
+
+  <style>
+    @font-face {
+      font-family: 'Good Vibes';
+      src: url('./assets/fonts/GoodVibes.ttf') format('truetype');
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Good Vibes';
+      src: url('./assets/fonts/Good%20Vibes%20-%20Demo.ttf') format('truetype');
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      --cream-bg: #FDFBF7;
+      --cream-card: #F5F0E8;
+      --lilac-deep: #6B3FA0;
+      --lilac-mid: #8C62BF;
+      --lilac-soft: #F1E9FA;
+      --sage-green: #5F7A61;
+      --spring-coral: #E07A5F;
+      --spring-gold: #D49B35;
+      --ink-dark: #2B2630;
+      --ink-muted: #5C5463;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #E6E0D6;
+      color: var(--ink-dark);
+      font-family: 'Montserrat', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .good-vibes,
+    .font-script {
+      font-family: 'Good Vibes', cursive !important;
+    }
+
+    .font-serif-editorial {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    .font-sans-body {
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    /* Contenedor de páginas A4 en pantalla */
+    .ebook-wrapper {
+      padding-top: 86px;
+      padding-bottom: 60px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .ebook-page {
+      width: 210mm;
+      min-height: 297mm;
+      background-color: var(--cream-bg);
+      position: relative;
+      box-shadow: 0 20px 50px rgba(43, 38, 48, 0.14);
+      padding: 16mm 18mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      border-radius: 4px;
+    }
+
+    .page-content {
+      position: relative;
+      z-index: 2;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Barra superior flotante (se oculta al imprimir/exportar PDF) */
+    .toolbar-floating {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 66px;
+      background: rgba(253, 251, 247, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(107, 63, 160, 0.16);
+      z-index: 50;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 20px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    }
+
+    /* Botón principal Descargar en PDF */
+    .btn-pdf {
+      background: linear-gradient(135deg, #6B3FA0 0%, #8C62BF 100%);
+      color: #ffffff;
+      border: none;
+      padding: 9px 18px;
+      border-radius: 9999px;
+      font-weight: 600;
+      font-size: 0.8125rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      box-shadow: 0 4px 14px rgba(107, 63, 160, 0.28);
+    }
+
+    .btn-pdf:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 18px rgba(107, 63, 160, 0.4);
+    }
+
+    /* Botón secundario Cargar Imágenes Locales para Vista Previa */
+    .btn-upload {
+      background-color: #F1E9FA;
+      color: #6B3FA0;
+      border: 1px solid rgba(107, 63, 160, 0.3);
+      padding: 8px 14px;
+      border-radius: 9999px;
+      font-weight: 600;
+      font-size: 0.78rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .btn-upload:hover {
+      background-color: #E5D6F7;
+    }
+
+    /* Tratamiento elegante para el logo con fondo negro sobre portada clara */
+    .logo-portada-wrapper {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .logo-portada-img {
+      max-width: 500px;
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      mix-blend-mode: screen;
+      border-radius: 8px;
+    }
+
+    /* Contenedores limpios para infografías y fotos reales */
+    .real-img-frame {
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .real-img-frame img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 8px;
+      object-fit: contain;
+    }
+
+    /* Checkboxes interactivos */
+    .custom-check {
+      appearance: none;
+      width: 17px;
+      height: 17px;
+      border: 1.5px solid #6B3FA0;
+      border-radius: 4px;
+      background-color: #fff;
+      cursor: pointer;
+      position: relative;
+      flex-shrink: 0;
+      margin-top: 2px;
+      transition: all 0.2s ease;
+    }
+
+    .custom-check:checked {
+      background-color: #6B3FA0;
+      border-color: #6B3FA0;
+    }
+
+    .custom-check:checked::after {
+      content: "✓";
+      position: absolute;
+      color: white;
+      font-size: 11px;
+      font-weight: bold;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+
+    /* Adaptación móvil en pantalla */
+    @media screen and (max-width: 840px) {
+      .ebook-wrapper {
+        padding-top: 78px;
+        padding-left: 12px;
+        padding-right: 12px;
+        gap: 20px;
+      }
+      .ebook-page {
+        width: 100%;
+        min-height: auto;
+        padding: 24px 18px;
+      }
+      .nav-links-desktop {
+        display: none;
+      }
+    }
+
+    /* ==========================================
+       CONFIGURACIÓN DE IMPRESIÓN Y PDF - A4
+    ========================================== */
+    @media print {
+      @page {
+        size: A4 portrait;
+        margin: 0;
+      }
+
+      html,
+      body {
+        background: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 210mm !important;
+      }
+
+      .toolbar-floating,
+      .no-print {
+        display: none !important;
+      }
+
+      .ebook-wrapper {
+        padding: 0 !important;
+        margin: 0 !important;
+        gap: 0 !important;
+        display: block !important;
+        width: 210mm !important;
+      }
+
+      .ebook-page {
+        display: block !important;
+        width: 210mm !important;
+        height: auto !important;
+        min-height: 297mm !important;
+        max-height: none !important;
+        margin: 0 !important;
+        padding: 14mm 16mm !important;
+        overflow: visible !important;
+        box-shadow: none !important;
+        border-radius: 0 !important;
+        page-break-after: always !important;
+        break-after: page !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .ebook-page:not(#portada) .page-content {
+        display: block !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: 0 !important;
+      }
+
+      .real-img-frame,
+      figure {
+        display: block !important;
+        overflow: visible !important;
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+      }
+
+      .real-img-frame img,
+      figure img {
+        display: block !important;
+        max-width: 100% !important;
+        height: auto !important;
+        object-fit: contain !important;
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+      }
+
+      .bg-white,
+      .bg-gradient-to-r,
+      .real-img-frame {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .ebook-page:not(#portada) .page-content > div:last-child {
+        margin-top: 10mm !important;
+      }
+
+      #portada {
+        display: flex !important;
+        flex-direction: column !important;
+        width: 210mm !important;
+        height: 297mm !important;
+        min-height: 297mm !important;
+        max-height: 297mm !important;
+        overflow: hidden !important;
+        page-break-after: always !important;
+        break-after: page !important;
+      }
+
+      #portada .page-content {
+        display: flex !important;
+        flex-direction: column !important;
+        height: 100% !important;
+      }
+
+      .ebook-page:last-child {
+        page-break-after: auto !important;
+        break-after: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- BARRA DE HERRAMIENTAS SUPERIOR (Oculta al imprimir / exportar PDF) -->
+  <header class="toolbar-floating">
+    <div class="flex items-center gap-3">
+      <span class="font-script text-2xl text-[#6B3FA0]">Lilas Marias</span>
+      <span class="hidden md:inline-block text-[11px] uppercase tracking-widest text-[#5C5463] border-l border-[#6B3FA0]/20 pl-3">
+        Ebook • Biotipo Primavera
+      </span>
+    </div>
+
+    <!-- Navegación rápida -->
+    <nav class="nav-links-desktop flex items-center gap-4 text-xs font-medium text-[#5C5463]">
+      <a href="#portada" class="hover:text-[#6B3FA0] transition-colors">Portada</a>
+      <a href="#introduccion-primavera" class="hover:text-[#6B3FA0] transition-colors">Introducción</a>
+      <a href="#cap1-subtono-primavera" class="hover:text-[#6B3FA0] transition-colors">Cap. 1: Subtono</a>
+      <a href="#cap2-paleta-primavera" class="hover:text-[#6B3FA0] transition-colors">Cap. 2: Paleta</a>
+      <a href="#proximas-secciones" class="hover:text-[#6B3FA0] transition-colors">Próximas Secciones</a>
+    </nav>
+
+    <!-- Acciones: Cargar imágenes locales para previsualizar + Descargar PDF -->
+    <div class="flex items-center gap-2">
+      <label for="localImagesInput" class="btn-upload" title="Seleccioná tus imágenes desde tu compu para verlas al instante">
+        <span>📁 Previsualizar mis fotos</span>
+        <input type="file" id="localImagesInput" accept="image/*" multiple class="hidden" onchange="cargarImagenesLocales(event)" />
+      </label>
+
+      <button onclick="descargarPDF()" class="btn-pdf" title="Guardar o imprimir el ebook en PDF">
+        <span>⬇ Descargar en PDF</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Aviso sutil de ayuda para PDF -->
+  <div id="pdfToast" class="no-print fixed bottom-5 right-5 max-w-sm bg-[#2B2630] text-white text-xs p-4 rounded-xl shadow-2xl border border-[#8C62BF]/40 hidden z-50">
+    <div class="flex items-start justify-between gap-3">
+      <div>
+        <p class="font-semibold text-[#E5D6F7] mb-1">Consejo para exportar tu PDF</p>
+        <p class="leading-relaxed text-gray-200">
+          En la ventana de impresión que se abrirá, elegí <strong>"Guardar como PDF"</strong> y activá la casilla <strong>"Gráficos de fondo"</strong> para conservar todos los colores y diseños editoriales.
+        </p>
+      </div>
+      <button onclick="cerrarToast()" class="text-gray-400 hover:text-white text-sm font-bold">✕</button>
+    </div>
+  </div>
+
+  <!-- Aviso de carga de imágenes locales -->
+  <div id="uploadToast" class="no-print fixed bottom-5 left-5 max-w-sm bg-[#5F7A61] text-white text-xs p-4 rounded-xl shadow-2xl hidden z-50">
+    <div class="flex items-start justify-between gap-3">
+      <p id="uploadToastText" class="leading-relaxed"></p>
+      <button onclick="document.getElementById('uploadToast').classList.add('hidden')" class="text-white/80 hover:text-white text-sm font-bold">✕</button>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       CONTENEDOR DE PÁGINAS DEL EBOOK — BIOTIPO PRIMAVERA
+  ========================================================== -->
+  <main class="ebook-wrapper">
+
+    <!-- =========================================================
+         PÁGINA 1: PORTADA — BIOTIPO COLORIMÉTRICO PRIMAVERA
+    ========================================================== -->
+    <section id="portada" class="ebook-page justify-between text-center">
+      <div class="absolute inset-6 border border-[#6B3FA0]/25 rounded-sm pointer-events-none z-10"></div>
+      <div class="absolute inset-8 border border-[#D49B35]/30 rounded-sm pointer-events-none z-10"></div>
+
+      <div class="page-content items-center justify-between py-8 px-4">
+        <!-- Logo Oficial Real -->
+        <div class="mt-2 flex flex-col items-center">
+          <div class="logo-portada-wrapper">
+            <img
+              src="img/lilas_marias_logo_transparente.png"
+              data-filename="lilas_marias_logo_transparente.jpg"
+              alt="Logo Lilas Marias - Asesoría de Imagen"
+              class="logo-portada-img"
+              onerror="manejarErrorImagen(this, 'img/lilas_marias_logo_transparente.jpg')"
+            />
+          </div>
+        </div>
+
+        <!-- Título Principal del 2do Ebook: Biotipo Primavera -->
+        <div class="w-full max-w-lg my-auto">
+          <div class="flex items-center justify-center gap-4 mb-5">
+            <span class="h-[1px] flex-1 bg-[#D49B35]/60"></span>
+            <span class="text-xs sm:text-sm tracking-[0.28em] uppercase text-[#6B3FA0] font-semibold">
+              Colorimetría • Fuego & Luz
+            </span>
+            <span class="h-[1px] flex-1 bg-[#D49B35]/60"></span>
+          </div>
+
+          <h1 class="font-script text-8xl sm:text-9xl text-[#2B2630] leading-none my-2 select-none">
+            Primavera
+          </h1>
+
+          <p class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#6B3FA0] tracking-wide mt-4">
+            Guía del Biotipo Colorimétrico Primavera
+          </p>
+
+          <div class="w-20 h-[2px] bg-[#E07A5F] mx-auto my-8"></div>
+
+          <p class="font-serif-editorial italic text-xl sm:text-2xl text-[#6B3FA0] leading-relaxed max-w-md mx-auto">
+            Cálida, brillante y luminosa: aprendé a encender tu brillo natural con tu paleta ideal
+          </p>
+        </div>
+
+        <!-- Pie de Portada -->
+        <div class="mb-2">
+          <p class="text-[11px] uppercase tracking-[0.26em] text-[#5C5463] font-medium">
+            Lilas Marias • Asesoría de Imagen Personalizada
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PÁGINA 2: INTRODUCCIÓN AL BIOTIPO PRIMAVERA
+    ========================================================== -->
+    <section id="introduccion-primavera" class="ebook-page">
+      <div class="page-content">
+        <div class="flex items-center justify-between border-b border-[#6B3FA0]/20 pb-3 mb-5">
+          <span class="text-[10px] uppercase tracking-[0.22em] text-[#6B3FA0] font-semibold">Introducción • Biotipo Primavera</span>
+          <span class="font-script text-xl text-[#6B3FA0]">Lilas Marias</span>
+        </div>
+
+        <h2 class="font-serif-editorial text-3xl sm:text-4xl font-bold text-[#2B2630] leading-tight mb-4">
+          La energía luminosa de la estación Primavera
+        </h2>
+
+        <div class="space-y-3.5 text-[13px] leading-relaxed text-[#2B2630] text-justify mb-5">
+          <p>
+            Si llegaste a esta guía es porque tu imagen resuena con la frescura, la calidez y la vitalidad del <strong>Biotipo Colorimétrico Primavera</strong> (asociado al elemento <strong>Fuego</strong> por su chispa, calidez y luminosidad).
+          </p>
+          <p class="font-semibold text-[#6B3FA0] italic font-serif-editorial text-lg text-left">
+            Tu piel no necesita colores pesados ni apagados para destacar: florece con tonos claros, vivos y bañados de luz.
+          </p>
+          <p>
+            En este ebook vamos a profundizar en todo lo que hace única a la mujer Primavera: cómo reconocer tu subtono cálido luminoso, qué colores de tu abanico realzan tu rostro sin opacar tus rasgos, qué metales y accesorios te favorecen más y cómo armar combinaciones prácticas en tu día a día.
+          </p>
+        </div>
+
+         <figure class="real-img-frame mb-3.5">
+          <img
+            src="img/cartilla_colorimetria_primavera.png"
+            data-filename="subtono_pulseras.jpeg"
+            alt="Guía de subtonos y joyería para Primavera"
+            class="max-h-[125mm] w-auto object-contain"
+            onerror="manejarErrorImagen(this, 'img/subtono_pulseras.jpeg')"
+          />
+          <figcaption class="text-[10px] text-[#5C5463] mt-1.5 font-medium text-center">
+            Referencia visual de metales y tonos cálidos luminosos • Lilas Marias
+          </figcaption>
+        </figure>  
+
+        <div class="bg-[#F5F0E8] border border-[#6B3FA0]/20 rounded-xl p-4 mb-4">
+          <h3 class="font-serif-editorial text-xl font-bold text-[#6B3FA0] mb-2">
+            Rasgos Clave del Biotipo Primavera
+          </h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-[11.5px]">
+            <div class="bg-[#FDFBF7] p-3 rounded-lg border border-[#E07A5F]/30">
+              <p class="font-bold text-[#A85219] mb-1">Temperatura y Brillo</p>
+              <p class="text-[#2B2630] leading-snug">Subtono cálido con matices dorados, durazno o miel; sensación de frescura, claridad y luz natural.</p>
+            </div>
+            <div class="bg-[#FDFBF7] p-3 rounded-lg border border-[#E07A5F]/30">
+              <p class="font-bold text-[#A85219] mb-1">Qué Evitar en Exceso</p>
+              <p class="text-[#2B2630] leading-snug">Colores muy oscuros o apagados cerca del rostro (como negro duro o grises ceniza fríos) que pueden endurecer o apagar tu luz.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-gradient-to-r from-[#6B3FA0] to-[#8C62BF] text-white rounded-xl p-4 shadow-md">
+          <p class="text-[10px] uppercase tracking-[0.25em] text-[#F1E9FA] font-semibold mb-1">
+            ✦ Esencia Primavera
+          </p>
+          <p class="font-serif-editorial text-base sm:text-lg leading-snug">
+            “Cuando vestís los colores correctos para Primavera, tu rostro se ve descansado, luminoso y vital incluso con lo mínimo.”
+          </p>
+        </div>
+
+        <div class="mt-auto pt-4 flex items-center justify-between text-[10px] text-[#5C5463] border-t border-[#6B3FA0]/15">
+          <span>Biotipo Primavera • Lilas Marias Asesoría de Imagen</span>
+          <span class="font-semibold text-[#6B3FA0]">02</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PÁGINA 3: CAPÍTULO 1 — SUBTONO CÁLIDO Y METALES PRIMAVERA
+    ========================================================== -->
+    <section id="cap1-subtono-primavera" class="ebook-page">
+      <div class="page-content">
+        <div class="flex items-center justify-between border-b border-[#6B3FA0]/20 pb-3 mb-4">
+          <span class="text-[10px] uppercase tracking-[0.22em] text-[#6B3FA0] font-semibold">Capítulo 01 • Subtono y Joyería</span>
+          <span class="font-script text-xl text-[#6B3FA0]">Lilas Marias</span>
+        </div>
+
+        <h2 class="font-serif-editorial text-3xl font-bold text-[#2B2630] leading-tight mb-2">
+          Subtono Cálido Primaveral: Oro, Coral y Luminosidad
+        </h2>
+        <p class="text-[12.5px] text-[#5C5463] leading-relaxed mb-3.5">
+          El biotipo Primavera se apoya en un <strong>subtono cálido</strong>: venas con tendencia verdosa u oliva en la muñeca, piel que suele broncearse con facilidad y reflejos cálidos o dorados al acercar una tela clara o joyería metálica.
+        </p>
+
+        <figure class="real-img-frame mb-3.5">
+          <img
+            src="img/Guía de subtonos y joyería pastel_calido.png"
+            data-filename="subtono_pulseras.jpeg"
+            alt="Guía de subtonos y joyería para Primavera"
+            class="max-h-[125mm] w-auto object-contain"
+            onerror="manejarErrorImagen(this, 'img/subtono_pulseras.jpeg')"
+          />
+          <figcaption class="text-[10px] text-[#5C5463] mt-1.5 font-medium text-center">
+            Referencia visual de metales y tonos cálidos luminosos • Lilas Marias
+          </figcaption>
+        </figure>  
+
+        <figure class="real-img-frame mb-3.5">
+          <img
+            src="img/Guía de subtonos y joyería pastel_neutro.png"
+            data-filename="subtono_pulseras.jpeg"
+            alt="Guía de subtonos y joyería para Primavera"
+            class="max-h-[125mm] w-auto object-contain"
+            onerror="manejarErrorImagen(this, 'img/subtono_pulseras.jpeg')"
+          />
+          <figcaption class="text-[10px] text-[#5C5463] mt-1.5 font-medium text-center">
+            Referencia visual de metales y tonos neutros luminosos • Lilas Marias
+          </figcaption>
+        </figure>
+
+        <div class="bg-[#F5F0E8] border border-[#6B3FA0]/20 rounded-xl p-3.5 text-[11.5px]">
+          <p class="font-bold text-[#6B3FA0] mb-1">Metales y Accesorios Aliados de Primavera:</p>
+          <p class="text-[#2B2630] leading-relaxed">
+            El <strong>oro amarillo</strong>, los dorados luminosos, los tonos coral, durazno y marfil se integran de forma natural con tu piel, aportando calidez sin restar frescura.
+          </p>
+        </div>
+
+        <div class="mt-auto pt-3 flex items-center justify-between text-[10px] text-[#5C5463] border-t border-[#6B3FA0]/15">
+          <span>Capítulo 01 • Subtono Cálido Primaveral</span>
+          <span class="font-semibold text-[#6B3FA0]">03</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PÁGINA 4: CAPÍTULO 2 — PALETA OFICIAL PRIMAVERA
+    ========================================================== -->
+    <section id="cap2-paleta-primavera" class="ebook-page">
+      <div class="page-content">
+        <div class="flex items-center justify-between border-b border-[#6B3FA0]/20 pb-3 mb-4">
+          <span class="text-[10px] uppercase tracking-[0.22em] text-[#6B3FA0] font-semibold">Capítulo 02 • Paleta Real Primavera</span>
+          <span class="font-script text-xl text-[#6B3FA0]">Lilas Marias</span>
+        </div>
+
+        <h2 class="font-serif-editorial text-3xl font-bold text-[#2B2630] leading-tight mb-2">
+          Tu Abanico Cromático Primavera
+        </h2>
+        <p class="text-[12.5px] text-[#5C5463] leading-relaxed mb-3.5">
+          Usá tu paleta Primavera como referencia al comprar prendas, pañuelos, labiales, esmaltes o accesorios. Combiná tonos luminosos y cálidos para lograr conjuntos armónicos y llenos de vida.
+        </p>
+
+        <figure class="real-img-frame mb-3.5">
+          <img
+            src="img/primavera.jpeg"
+            data-filename="primavera.jpeg"
+            alt="Paleta Primavera Lilas Marias - Colorimetría y Asesoría de Imagen"
+            class="max-h-[135mm] w-auto object-contain"
+            onerror="manejarErrorImagen(this, 'img/primavera.jpeg')"
+          />
+          <figcaption class="text-[10px] text-[#5C5463] mt-1.5 font-medium text-center">
+            Paleta Primavera • Lilas Marias Colorimetría & Asesoría de Imagen
+          </figcaption>
+        </figure>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-[11px]">
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-lg p-3">
+            <p class="font-bold text-[#6B3FA0] mb-0.5">Neutros Luminosos Primavera</p>
+            <p class="text-[#2B2630] leading-snug">Marfil, crema cálido, beige arena, camel suave y dorados claros para bases versátiles.</p>
+          </div>
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-lg p-3">
+            <p class="font-bold text-[#6B3FA0] mb-0.5">Colores Acento Primavera</p>
+            <p class="text-[#2B2630] leading-snug">Coral, salmón, durazno, amarillo cálido, verde manzana/lima y turquesa luminoso.</p>
+          </div>
+        </div>
+
+        <div class="mt-auto pt-3 flex items-center justify-between text-[10px] text-[#5C5463] border-t border-[#6B3FA0]/15">
+          <span>Capítulo 02 • Paleta Real Primavera</span>
+          <span class="font-semibold text-[#6B3FA0]">04</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PÁGINA 5: ESPACIO PREPARADO PARA PRÓXIMAS SECCIONES PRIMAVERA
+    ========================================================== -->
+    <section id="proximas-secciones" class="ebook-page">
+      <div class="page-content">
+        <div class="flex items-center justify-between border-b border-[#6B3FA0]/20 pb-3 mb-4">
+          <span class="text-[10px] uppercase tracking-[0.22em] text-[#6B3FA0] font-semibold">En Construcción • Biotipo Primavera</span>
+          <span class="font-script text-xl text-[#6B3FA0]">Lilas Marias</span>
+        </div>
+
+        <h2 class="font-serif-editorial text-3xl font-bold text-[#2B2630] leading-tight mb-2">
+          Próximas Secciones del Ebook Primavera
+        </h2>
+        <p class="text-[12.5px] text-[#5C5463] leading-relaxed mb-4">
+          Esta base ya está lista con tu estilo, tipografías, descarga a PDF y carga local de fotos. Contame qué vamos agregando a continuación para el biotipo Primavera (subestaciones, combinaciones de prendas, maquillaje/cabello, silueta o accesorios):
+        </p>
+
+        <div class="bg-[#F5F0E8] border border-[#6B3FA0]/20 rounded-xl p-4 space-y-2.5 text-[12px]">
+          <p class="font-semibold text-[#6B3FA0]">Lista de trabajo para este ebook:</p>
+          <p class="text-[#2B2630]">• Subtipos de Primavera (Clara / Brillante / Cálida) si querés detallarlos.</p>
+          <p class="text-[#2B2630]">• Combinaciones de looks, estampas y neutros ideales para Primavera.</p>
+          <p class="text-[#2B2630]">• Accesorios, cabello, silueta o tests que quieras sumar con tus imágenes.</p>
+        </div>
+
+        <div class="mt-auto pt-3 flex items-center justify-between text-[10px] text-[#5C5463] border-t border-[#6B3FA0]/15">
+          <span>Biotipo Primavera • Lilas Marias</span>
+          <span class="font-semibold text-[#6B3FA0]">05</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    function descargarPDF() {
+      const toast = document.getElementById('pdfToast');
+      toast.classList.remove('hidden');
+      setTimeout(() => {
+        window.print();
+      }, 250);
+    }
+
+    function cerrarToast() {
+      document.getElementById('pdfToast').classList.add('hidden');
+    }
+
+    // Permite cargar imágenes reales desde la computadora para verlas al instante en la vista previa
+    function cargarImagenesLocales(event) {
+      const files = Array.from(event.target.files || []);
+      if (!files.length) return;
+
+      const mapaArchivos = new Map();
+      files.forEach(file => {
+        const nombreLimpio = file.name.toLowerCase().replace(/\s+/g, '_');
+        mapaArchivos.set(file.name.toLowerCase(), file);
+        mapaArchivos.set(nombreLimpio, file);
+      });
+
+      let actualizadas = 0;
+      document.querySelectorAll('img[data-filename]').forEach(img => {
+        const esperado = (img.dataset.filename || '').toLowerCase();
+        const esperadoLimpio = esperado.replace(/\s+/g, '_');
+        const archivoMatch = mapaArchivos.get(esperado) || mapaArchivos.get(esperadoLimpio);
+
+        if (archivoMatch) {
+          const urlLocal = URL.createObjectURL(archivoMatch);
+          img.dataset.fallbackApplied = "true";
+          img.src = urlLocal;
+          actualizadas++;
+        }
+      });
+
+      const toast = document.getElementById('uploadToast');
+      const toastText = document.getElementById('uploadToastText');
+      toastText.textContent = actualizadas > 0
+        ? `Se cargaron ${actualizadas} imagen(es) en la vista previa. Recordá guardarlas también en tu carpeta img/ para publicar en tu web.`
+        : `No coincidieron los nombres de archivo con los esperados. Revisá que coincidan con los nombres de tus imágenes en img/.`;
+      toast.classList.remove('hidden');
+    }
+  </script>
+</body>
+</html>

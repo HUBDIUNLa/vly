@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Asesoramiento de imagen corporativa | Lilas Marías</title>
+
+  <link rel="icon" href="assets/img/adorno-hojas-1.ico" type="image/x-icon" />
+<link rel="shortcut icon" href="assets/img/adorno-hojas-1.ico" type="image/x-icon" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="page-colorimetria">
+
+  <header class="site-header site-header--solid">
+    <nav class="navbar" aria-label="Navegación principal">
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links-left">
+        <li><a href="index.html#inicio">Inicio</a></li>
+        <li><a href="index.html#nosotras">Nosotras</a></li>
+
+        <li class="nav-dropdown">
+          <a href="index.html#servicios" class="dropdown-trigger">Servicios ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="colorimetria.html">Colorimetría</a></li>
+            <li><a href="index.html#asesoramiento-personal">Asesoramiento de imagen personal</a></li>
+            <li><a href="asesoramiento-corporativo.html">Asesoramiento de imagen corporativa</a></li>
+            <li><a href="index.html#servicio-diseno">Diseño</a></li>
+            <li><a href="index.html#branding">Branding</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-dropdown">
+          <a href="index.html#productos" class="dropdown-trigger">Productos ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="index.html#productos-digitales">Productos digitales</a></li>
+            <li><a href="index.html#accesorios">Accesorios</a></li>
+            <li><a href="index.html#deco">Deco</a></li>
+            <li><a href="index.html#diseno">Diseño</a></li>
+            <li><a href="index.html#indumentaria">Indumentaria</a></li>
+          </ul>
+        </li>
+
+        <li><a href="colorimetria.html">Colorimetría</a></li>
+      </ul>
+
+      <div class="nav-link-right">
+        <a href="index.html#contactanos" class="nav-contact">Contactanos</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="colorimetria-main" id="inicio">
+    <section class="colorimetria-intro">
+      <p class="colorimetria-eyebrow">Lilas Marías · Servicios</p>
+      <h1 class="colorimetria-page-title">Asesoramiento de imagen corporativa</h1>
+      <p class="colorimetria-page-lead">
+        Construí una identidad visual coherente y cercana para tu equipo, marca o espacio de
+        trabajo, cuidando cada detalle cromático y estético.
+      </p>
+    </section>
+
+    <section class="estacion-bloque estacion-bloque--lilac" aria-label="Detalles del servicio corporativo">
+      <img
+        src="assets/img/adorno-lila-1.png"
+        alt=""
+        aria-hidden="true"
+        class="botanical-decor botanical-decor--xl pos-edge-top-left rot-right-25"
+      />
+      <img
+        src="assets/img/adorno-hojas-1.png"
+        alt=""
+        aria-hidden="true"
+        class="botanical-decor botanical-decor--lg pos-edge-bottom-right rot-left-20"
+      />
+
+      <div class="estacion-inner">
+        <div class="tarjetas-grid">
+          <article class="tarjeta-estacion">
+            <div class="tarjeta-contenido">
+              <h2 class="tarjeta-nombre" style="margin-bottom: 10px;">Equipos y cultura</h2>
+              <p>
+                Lineamientos claros y respetuosos para que cada integrante proyecte profesionalismo
+                sin perder su propia impronta ni comodidad.
+              </p>
+            </div>
+          </article>
+
+          <article class="tarjeta-estacion">
+            <div class="tarjeta-contenido">
+              <h2 class="tarjeta-nombre" style="margin-bottom: 10px;">Paleta y presencia</h2>
+              <p>
+                Definición de colores aliados, texturas y detalles visuales para eventos, atención
+                al cliente, piezas gráficas o ambientes.
+              </p>
+            </div>
+          </article>
+
+          <article class="tarjeta-estacion">
+            <div class="tarjeta-contenido">
+              <h2 class="tarjeta-nombre" style="margin-bottom: 10px;">Acompañamiento a medida</h2>
+              <p>
+                Propuestas adaptadas al tamaño y etapa de cada proyecto, desde emprendimientos en
+                crecimiento hasta equipos consolidados.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a href="#inicio" class="back-to-top" aria-label="Volver arriba" title="Volver arriba">↑</a>
+
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const navLeft = document.querySelector('.nav-links-left');
+
+    if (toggle && navLeft) {
+      toggle.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const expanded = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', !expanded);
+        navLeft.classList.toggle('active');
+      });
+    }
+
+    const dropdowns = document.querySelectorAll('.nav-dropdown');
+
+    dropdowns.forEach((dropdown) => {
+      const trigger = dropdown.querySelector('.dropdown-trigger');
+      trigger.addEventListener('click', (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        const isOpen = dropdown.classList.contains('is-open');
+        dropdowns.forEach((d) => d.classList.remove('is-open'));
+        if (!isOpen) dropdown.classList.add('is-open');
+      });
+    });
+
+    document.addEventListener('click', () => {
+      dropdowns.forEach((d) => d.classList.remove('is-open'));
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        dropdowns.forEach((d) => d.classList.remove('is-open'));
+      }
+    });
+
+    const header = document.querySelector('.site-header');
+    const backToTop = document.querySelector('.back-to-top');
+
+    window.addEventListener('scroll', () => {
+      const scrolled = window.scrollY > 80;
+      if (header) header.classList.toggle('is-scrolled', scrolled);
+      if (backToTop) backToTop.classList.toggle('is-visible', window.scrollY > 350);
+    }, { passive: true });
+  </script>
+</body>
+</html>

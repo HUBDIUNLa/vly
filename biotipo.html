@@ -1,0 +1,2774 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biotipo — Lilas Marias | Asesoría de Imagen</title>
+
+  <link rel="icon" href="assets/img/adorno-hojas-1.ico" type="image/x-icon" />
+<link rel="shortcut icon" href="assets/img/adorno-hojas-1.ico" type="image/x-icon" />
+
+  <!-- Tailwind CSS para estructura y responsividad -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Tipografías Editoriales: Playfair Display, Great Vibes y Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=good+vibes&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+
+  <script>
+    // Definir el respaldo de imágenes en el <head> para que exista antes de que carguen las etiquetas <img>
+    window.manejarErrorImagen = function(imgElement, rutaEsperada) {
+      if (!imgElement || imgElement.dataset.fallbackApplied) return;
+      imgElement.dataset.fallbackApplied = "true";
+      imgElement.src = "https://placehold.co/600x400/F5F0E8/6B3FA0?text=Colocar+archivo:+" + encodeURIComponent(rutaEsperada);
+    };
+  </script>
+
+  <style>
+
+@font-face {
+    font-family: 'Good Vibes';
+    src: url('./assets/fonts/GoodVibes.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+.good-vibes {
+    font-family: 'Good Vibes', cursive;
+}
+
+    :root {
+      --cream-bg: #FDFBF7;
+      --cream-card: #F5F0E8;
+      --lilac-deep: #6B3FA0;
+      --lilac-mid: #8C62BF;
+      --lilac-soft: #F1E9FA;
+      --sage-green: #5F7A61;
+      --ink-dark: #2B2630;
+      --ink-muted: #5C5463;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #E6E0D6;
+      color: var(--ink-dark);
+      font-family: 'Montserrat', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    @font-face {
+    font-family: 'Good Vibes';
+    src: url('./assets/fonts/Good%20Vibes%20-%20Demo.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+.font-script {
+    font-family: 'Good Vibes', cursive !important;
+}
+
+    .font-serif-editorial {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    .font-script {
+      font-family: 'Good Vibes', cursive;
+    }
+
+    .font-sans-body {
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    /* Contenedor de páginas A4 en pantalla */
+    .ebook-wrapper {
+      padding-top: 86px;
+      padding-bottom: 60px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .ebook-page {
+      width: 210mm;
+      min-height: 297mm;
+      background-color: var(--cream-bg);
+      position: relative;
+      box-shadow: 0 20px 50px rgba(43, 38, 48, 0.14);
+      padding: 16mm 18mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      border-radius: 4px;
+    }
+
+    .page-content {
+      position: relative;
+      z-index: 2;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Barra superior flotante (se oculta al imprimir/exportar PDF) */
+    .toolbar-floating {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 66px;
+      background: rgba(253, 251, 247, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(107, 63, 160, 0.16);
+      z-index: 50;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 20px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    }
+
+    /* Botón principal Descargar en PDF */
+    .btn-pdf {
+      background: linear-gradient(135deg, #6B3FA0 0%, #8C62BF 100%);
+      color: #ffffff;
+      border: none;
+      padding: 9px 18px;
+      border-radius: 9999px;
+      font-weight: 600;
+      font-size: 0.8125rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      box-shadow: 0 4px 14px rgba(107, 63, 160, 0.28);
+    }
+
+    .btn-pdf:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 18px rgba(107, 63, 160, 0.4);
+    }
+
+    /* Botón secundario Cargar Imágenes Locales para Vista Previa */
+    .btn-upload {
+      background-color: #F1E9FA;
+      color: #6B3FA0;
+      border: 1px solid rgba(107, 63, 160, 0.3);
+      padding: 8px 14px;
+      border-radius: 9999px;
+      font-weight: 600;
+      font-size: 0.78rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .btn-upload:hover {
+      background-color: #E5D6F7;
+    }
+
+    /* Tratamiento elegante para el logo con fondo negro sobre portada clara */
+    .logo-portada-wrapper {
+      
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .logo-portada-img {
+      max-width: 500px;
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      mix-blend-mode: screen;
+      border-radius: 8px;
+    }
+
+    /* Contenedores limpios para infografías y fotos reales */
+    .real-img-frame {
+      
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .real-img-frame img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 8px;
+      object-fit: contain;
+    }
+
+    /* Checkboxes interactivos */
+    .custom-check {
+      appearance: none;
+      width: 17px;
+      height: 17px;
+      border: 1.5px solid #6B3FA0;
+      border-radius: 4px;
+      background-color: #fff;
+      cursor: pointer;
+      position: relative;
+      flex-shrink: 0;
+      margin-top: 2px;
+      transition: all 0.2s ease;
+    }
+
+    .custom-check:checked {
+      background-color: #6B3FA0;
+      border-color: #6B3FA0;
+    }
+
+    .custom-check:checked::after {
+      content: "✓";
+      position: absolute;
+      color: white;
+      font-size: 11px;
+      font-weight: bold;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+
+    /* Adaptación móvil en pantalla */
+    @media screen and (max-width: 840px) {
+      .ebook-wrapper {
+        padding-top: 78px;
+        padding-left: 12px;
+        padding-right: 12px;
+        gap: 20px;
+      }
+      .ebook-page {
+        width: 100%;
+        min-height: auto;
+        padding: 24px 18px;
+      }
+      .nav-links-desktop {
+        display: none;
+      }
+    }
+
+    /* Configuración exacta de impresión / exportación PDF */
+
+
+/* ==========================================
+   CONFIGURACIÓN DE IMPRESIÓN Y PDF - A4
+========================================== */
+
+@media print {
+
+  @page {
+    size: A4 portrait;
+    margin: 0;
+  }
+
+  html,
+  body {
+    background: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 210mm !important;
+  }
+
+  .toolbar-floating,
+  .no-print {
+    display: none !important;
+  }
+
+  .ebook-wrapper {
+    padding: 0 !important;
+    margin: 0 !important;
+    gap: 0 !important;
+    display: block !important;
+    width: 210mm !important;
+  }
+
+  /* Cada sección mantiene su formato A4 mínimo,
+     pero puede crecer si tiene más contenido */
+
+  .ebook-page {
+    display: block !important;
+    width: 210mm !important;
+
+    height: auto !important;
+    min-height: 297mm !important;
+    max-height: none !important;
+
+    margin: 0 !important;
+    padding: 14mm 16mm !important;
+
+    overflow: visible !important;
+
+    box-shadow: none !important;
+    border-radius: 0 !important;
+
+    page-break-after: always !important;
+    break-after: page !important;
+
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* El contenido fluye naturalmente entre hojas */
+
+  .ebook-page:not(#portada) .page-content {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+  }
+
+  /* Evitar que las imágenes se corten entre páginas */
+
+  .real-img-frame,
+  figure {
+    display: block !important;
+    overflow: visible !important;
+
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  .real-img-frame img,
+  figure img {
+    display: block !important;
+    max-width: 100% !important;
+    height: auto !important;
+    object-fit: contain !important;
+
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  /* Evitar cortes dentro de tarjetas y bloques */
+
+  .bg-white,
+  .bg-gradient-to-r,
+  .real-img-frame {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* Separación del pie de página */
+
+  .ebook-page:not(#portada) .page-content > div:last-child {
+    margin-top: 10mm !important;
+  }
+
+  /* Mantener la portada en una sola hoja */
+
+  #portada {
+    display: flex !important;
+    flex-direction: column !important;
+
+    width: 210mm !important;
+    height: 297mm !important;
+    min-height: 297mm !important;
+    max-height: 297mm !important;
+
+    overflow: hidden !important;
+    page-break-after: always !important;
+    break-after: page !important;
+  }
+
+  #portada .page-content {
+    display: flex !important;
+    flex-direction: column !important;
+    height: 100% !important;
+  }
+
+  /* Última página sin salto adicional */
+
+  .ebook-page:last-child {
+    page-break-after: auto !important;
+    break-after: auto !important;
+  }
+
+}
+
+
+   
+  </style>
+</head>
+<body>
+
+  <!-- BARRA DE HERRAMIENTAS SUPERIOR (Oculta al imprimir / exportar PDF) -->
+  <header class="toolbar-floating">
+    <div class="flex items-center gap-3">
+      <span class="font-script text-2xl text-[#6B3FA0]">Lilas Marias</span>
+      <span class="hidden md:inline-block text-[11px] uppercase tracking-widest text-[#5C5463] border-l border-[#6B3FA0]/20 pl-3">
+        Ebook • Asesoría de Imagen
+      </span>
+    </div>
+
+    <!-- Navegación rápida -->
+    <nav class="nav-links-desktop flex items-center gap-4 text-xs font-medium text-[#5C5463]">
+      <a href="#portada" class="hover:text-[#6B3FA0] transition-colors">Portada</a>
+      <a href="#introduccion" class="hover:text-[#6B3FA0] transition-colors">Introducción</a>
+      <a href="#cap1-subtonos" class="hover:text-[#6B3FA0] transition-colors">Cap. 1: Subtonos</a>
+      <a href="#cap1-test" class="hover:text-[#6B3FA0] transition-colors">Test Práctico</a>
+      <a href="#cap2-estaciones" class="hover:text-[#6B3FA0] transition-colors">Cap. 2: 4 Estaciones</a>
+      <a href="#cap2-paletas" class="hover:text-[#6B3FA0] transition-colors">Paletas Reales</a>
+       <a href="#cap3-cuerpo" class="hover:text-[#6B3FA0] transition-colors">Cap. 3: Cuerpos</a>
+      <a href="#medidas-cuerpo-rostro" class="hover:text-[#6B3FA0] transition-colors">Medidas</a>
+    </nav>
+
+    <!-- Acciones: Cargar imágenes locales para previsualizar + Descargar PDF -->
+    <div class="flex items-center gap-2">
+      <label for="localImagesInput" class="btn-upload" title="Seleccioná tus imágenes desde tu compu para verlas al instante">
+        <span>📁 Previsualizar mis fotos</span>
+        <input type="file" id="localImagesInput" accept="img/*" multiple class="hidden" onchange="cargarImagenesLocales(event)" />
+      </label>
+
+      <button onclick="descargarPDF()" class="btn-pdf" title="Guardar o imprimir el ebook en PDF">
+        <span>⬇ Descargar en PDF</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Aviso sutil de ayuda para PDF (reemplaza alert()) -->
+  <div id="pdfToast" class="no-print fixed bottom-5 right-5 max-w-sm bg-[#2B2630] text-white text-xs p-4 rounded-xl shadow-2xl border border-[#8C62BF]/40 hidden z-50">
+    <div class="flex items-start justify-between gap-3">
+      <div>
+        <p class="font-semibold text-[#E5D6F7] mb-1">Consejo para exportar tu PDF</p>
+        <p class="leading-relaxed text-gray-200">
+          En la ventana de impresión que se abrirá, elegí <strong>"Guardar como PDF"</strong> y activá la casilla <strong>"Gráficos de fondo"</strong> para conservar todos los colores y diseños editoriales.
+        </p>
+      </div>
+      <button onclick="cerrarToast()" class="text-gray-400 hover:text-white text-sm font-bold">✕</button>
+    </div>
+  </div>
+
+  <!-- Aviso de carga de imágenes locales -->
+  <div id="uploadToast" class="no-print fixed bottom-5 left-5 max-w-sm bg-[#5F7A61] text-white text-xs p-4 rounded-xl shadow-2xl hidden z-50">
+    <div class="flex items-start justify-between gap-3">
+      <p id="uploadToastText" class="leading-relaxed"></p>
+      <button onclick="document.getElementById('uploadToast').classList.add('hidden')" class="text-white/80 hover:text-white text-sm font-bold">✕</button>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       CONTENEDOR DE PÁGINAS DEL EBOOK
+  ========================================================== -->
+  <main class="ebook-wrapper">
+
+    <!-- =========================================================
+         PÁGINA 1: PORTADA EDITORIAL (Solo imágenes reales, 0 dibujos)
+    ========================================================== -->
+    <section id="portada" class="ebook-page justify-between text-center">
+      <!-- Marco editorial sutil -->
+      <div class="absolute inset-6 border border-[#6B3FA0]/25 rounded-sm pointer-events-none z-10"></div>
+      <div class="absolute inset-8 border border-[#5F7A61]/20 rounded-sm pointer-events-none z-10"></div>
+
+      <div class="page-content items-center justify-between py-8 px-4">
+        <!-- Logo Oficial Real: img/lilas_marias_logo_transparente.jpg -->
+        <div class="mt-2 flex flex-col items-center">
+          <div class="logo-portada-wrapper">
+            <img
+              src="img/lilas_marias_logo_transparente.png"
+              data-filename="lilas_marias_logo_transparente.jpg"
+              alt="Logo Lilas Marias - Asesoría de Imagen"
+              class="logo-portada-img"
+              onerror="manejarErrorImagen(this, 'img/lilas_marias_logo_transparente.jpg')"
+            />
+          </div>
+        </div>
+
+        <!-- Título Principal del Ebook -->
+        <div class="w-full max-w-lg my-auto">
+          <div class="flex items-center justify-center gap-4 mb-5">
+            <span class="h-[1px] flex-1 bg-[#6B3FA0]/45"></span>
+            <span class="text-xs sm:text-sm tracking-[0.28em] uppercase text-[#6B3FA0] font-semibold">
+              Asesoría de Imagen
+            </span>
+            <span class="h-[1px] flex-1 bg-[#6B3FA0]/45"></span>
+          </div>
+
+         
+          <h1 class="font-script text-8xl sm:text-9xl text-[#2B2630] leading-none my-2 select-none">
+            Biotipo
+          </h1>
+
+          <p class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#6B3FA0] tracking-wide mt-4">
+            Conocé tu silueta, resalta tu belleza
+          </p>
+
+          <div class="w-20 h-[2px] bg-[#5F7A61] mx-auto my-8"></div>
+
+          <p class="font-serif-editorial italic text-xl sm:text-2xl text-[#6B3FA0] leading-relaxed max-w-md mx-auto">
+            Descubrí cómo potenciar tu imagen en armonía con tu cuerpo y tu colorimetría natural
+          </p>
+        </div>
+
+        <!-- Pie de Portada -->
+        <div class="mb-2">
+          <p class="text-[11px] uppercase tracking-[0.26em] text-[#5C5463] font-medium">
+            Guía Práctica de Colorimetría, Subtonos y Silueta
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PÁGINA 2: INTRODUCCIÓN Y LOS 4 BIOTIPOS ESTACIONALES
+    ========================================================== -->
+    <section id="introduccion" class="ebook-page">
+      <div class="page-content">
+        <!-- Encabezado de página -->
+        <div class="flex items-center justify-between border-b border-[#6B3FA0]/20 pb-3 mb-5">
+          <span class="text-[10px] uppercase tracking-[0.22em] text-[#6B3FA0] font-semibold">Introducción</span>
+          <span class="font-script text-xl text-[#6B3FA0]">Lilas Marias</span>
+        </div>
+
+        <h2 class="font-serif-editorial text-3xl sm:text-4xl font-bold text-[#2B2630] leading-tight mb-4">
+          El arte de vestir tu verdadera esencia
+        </h2>
+
+        <div class="space-y-3.5 text-[13.5px] leading-relaxed text-[#2B2630] text-justify">
+          <p>
+            ¿Alguna vez te probaste una prenda o un accesorio que en la vidriera se veía espectacular, pero al ponértelo sentiste que te apagaba o marcaba tus ojeras? Y por el contrario, ¿notaste cómo ciertos colores o metales hacen que tu piel brille al instante, incluso en esos días en los que no llevás maquillaje?
+          </p>
+          <p class="font-semibold text-[#6B3FA0] italic font-serif-editorial text-lg text-left">
+            Eso no es casualidad ni cuestión de suerte: es armonía visual.
+          </p>
+          <p>
+            Conocer tu biotipo y tu colorimetría no se trata de encasillarte en reglas rígidas ni de limitar tu guardarropa; al contrario, es la herramienta definitiva de libertad y autoconocimiento estético. Cuando entendés las características naturales de tu cuerpo y los matices únicos de tu piel, dejás de comprar por impulso y empezás a elegir con intención.
+          </p>
+          <p>
+            En esta guía vas a descubrir paso a paso cómo leer tus propias proporciones y tu paleta natural. Vas a aprender a identificar qué colores iluminan tu rostro, qué metales potencian tu brillo natural y cómo equilibrar tu silueta para construir un estilo auténtico que hable por vos antes de que digas una sola palabra.
+          </p>
+        </div>
+
+        <!-- Los 4 Biotipos según Colorimetría y Elementos -->
+        <div class="mt-6 bg-[#F5F0E8] border border-[#6B3FA0]/20 rounded-xl p-5">
+          <div class="flex items-center gap-2 mb-2">
+            <span class="inline-block w-2 h-2 rounded-full bg-[#6B3FA0]"></span>
+            <h3 class="font-serif-editorial text-2xl font-bold text-[#6B3FA0]">
+              Los 4 Biotipos en función de la Colorimetría
+            </h3>
+          </div>
+          <p class="text-xs text-[#5C5463] leading-relaxed mb-4">
+            Dentro de la asesoría de imagen integral, clasificamos la armonía cromática de las personas en <strong>cuatro grandes biotipos estacionales</strong>, asociados a los elementos de la naturaleza, la temperatura de la piel y el contraste natural:
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <!-- 1. Primavera / Fuego -->
+            <div class="bg-[#FDFBF7] rounded-lg p-3.5 border-l-4 border-[#D98245] shadow-sm">
+              <div class="flex items-center justify-between mb-1">
+                <h4 class="font-serif-editorial text-lg font-bold text-[#2B2630]">
+                  1. Primavera • Fuego
+                </h4>
+                <span class="text-[10px] uppercase tracking-wider px-2 py-0.5 rounded-full bg-[#FBE8D8] text-[#A85219] font-semibold">
+                  Cálida & Luminosa
+                </span>
+              </div>
+              <p class="text-[12px] text-[#5C5463] leading-relaxed">
+                Representa la <strong>calidez, la luz y la vitalidad</strong>. Tiene subtono cálido dorado, brillo natural y rasgos claros o radiantes. Se enciende con colores vibrantes, coral, durazno, turquesa y joyería en oro amarillo.
+              </p>
+            </div>
+
+            <!-- 2. Verano / Agua -->
+            <div class="bg-[#FDFBF7] rounded-lg p-3.5 border-l-4 border-[#7B9EC2] shadow-sm">
+              <div class="flex items-center justify-between mb-1">
+                <h4 class="font-serif-editorial text-lg font-bold text-[#2B2630]">
+                  2. Verano • Agua
+                </h4>
+                <span class="text-[10px] uppercase tracking-wider px-2 py-0.5 rounded-full bg-[#E3EDF5] text-[#3F6387] font-semibold">
+                  Fría & Suave
+                </span>
+              </div>
+              <p class="text-[12px] text-[#5C5463] leading-relaxed">
+                Evoca la <strong>suavidad, la frescura y la delicadeza</strong>. Presenta subtono frío rosado o azulado y bajo contraste entre piel, ojos y cabello. Brilla con tonos pastel, empolvados, lavanda, malva y plata.
+              </p>
+            </div>
+
+            <!-- 3. Otoño / Tierra -->
+            <div class="bg-[#FDFBF7] rounded-lg p-3.5 border-l-4 border-[#8F5B34] shadow-sm">
+              <div class="flex items-center justify-between mb-1">
+                <h4 class="font-serif-editorial text-lg font-bold text-[#2B2630]">
+                  3. Otoño • Tierra
+                </h4>
+                <span class="text-[10px] uppercase tracking-wider px-2 py-0.5 rounded-full bg-[#EFE3D8] text-[#6E4220] font-semibold">
+                  Cálida & Profunda
+                </span>
+              </div>
+              <p class="text-[12px] text-[#5C5463] leading-relaxed">
+                Simboliza la <strong>profundidad, la calidez envolvente y la riqueza</strong>. Combina subtono cálido con matices terrosos y especiados. Se potencia con terracota, verde oliva, mostaza, marrón chocolate y bronce.
+              </p>
+            </div>
+
+            <!-- 4. Invierno / Aire -->
+            <div class="bg-[#FDFBF7] rounded-lg p-3.5 border-l-4 border-[#6B3FA0] shadow-sm">
+              <div class="flex items-center justify-between mb-1">
+                <h4 class="font-serif-editorial text-lg font-bold text-[#2B2630]">
+                  4. Invierno • Aire
+                </h4>
+                <span class="text-[10px] uppercase tracking-wider px-2 py-0.5 rounded-full bg-[#F1E9FA] text-[#6B3FA0] font-semibold">
+                  Fría & Intensa
+                </span>
+              </div>
+              <p class="text-[12px] text-[#5C5463] leading-relaxed">
+                Refleja el <strong>contraste, la intensidad y la nitidez</strong>. Tiene subtono frío con rasgos definidos y alto contraste natural. Deslumbra con colores puros, saturados, fucsia, azul eléctrico, negro y plata.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pie de página -->
+        <div class="mt-auto pt-4 flex items-center justify-between text-[10px] text-[#5C5463] border-t border-[#6B3FA0]/15">
+          <span>Biotipo • Conocé tu silueta, resalta tu belleza</span>
+          <span class="font-semibold text-[#6B3FA0]">02</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PÁGINA 3: CAPÍTULO 1 — EL SUBTONO DE PIEL + INFOGRAFÍAS REALES
+    ========================================================== -->
+    <section id="cap1-subtonos" class="ebook-page">
+      <div class="page-content">
+        <!-- Encabezado -->
+        <div class="flex items-center justify-between border-b border-[#6B3FA0]/20 pb-3 mb-4">
+          <span class="text-[10px] uppercase tracking-[0.22em] text-[#6B3FA0] font-semibold">Capítulo 01 • Colorimetría Base</span>
+          <span class="font-script text-xl text-[#6B3FA0]">Lilas Marias</span>
+        </div>
+
+        <h2 class="font-serif-editorial text-3xl font-bold text-[#2B2630] leading-tight mb-2">
+          El Subtono de Piel: La base de tu luz natural
+        </h2>
+        <p class="text-[12.5px] text-[#5C5463] leading-relaxed mb-3">
+          Antes de elegir prendas o accesorios, empezamos por el lienzo principal: <strong>tu piel</strong>. El <strong>tono</strong> es el color superficial (claro, medio, oscuro) y varía si tomás sol; el <strong>subtono</strong> es el matiz térmico interno que <strong>nunca cambia</strong> y define qué metales y colores iluminan tu rostro.
+        </p>
+
+        <!-- Tus 2 Infografías Reales de Subtonos lado a lado -->
+        <div class="grid grid-cols-1 gap-3.5 my-auto">
+          <figure class="real-img-frame m-0">
+            <img
+              src="img/Guía de subtonos y joyería pastel.png"
+              data-filename="subtono_pulseras.jpeg"
+              alt="Guía de Subtonos de Piel - Pulseras y Metales"
+              class="max-h-[145mm] w-auto object-contain"
+              onerror="manejarErrorImagen(this, 'img/subtono_pulseras.jpeg')"
+            />
+            <figcaption class="text-[10px] text-[#5C5463] mt-1.5 font-medium text-center">
+              Guía visual de metales, pulseras y tonos según tu subtono
+            </figcaption>
+          </figure>
+
+          <figure class="real-img-frame m-0">
+            <img
+              src="img/Guía visual de subtonos de piel.png"
+              data-filename="subtonos.jpeg"
+              alt="Descubre tu Subtono de Piel - Cálido, Frío y Neutro"
+              class="max-h-[145mm] w-auto object-contain"
+              onerror="manejarErrorImagen(this, 'img/subtonos.jpeg')"
+            />
+            <figcaption class="text-[10px] text-[#5C5463] mt-1.5 font-medium text-center">
+              Características faciales, venas y reacción solar por subtono
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Resumen rápido en 3 columnas debajo de las infografías -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 mt-4 text-[11px]">
+          <div class="bg-[#FBF4EA] border border-[#DFC49F] rounded-lg p-2.5">
+            <p class="font-bold text-[#8A5A22] uppercase tracking-wider text-[10px] mb-0.5">Subtono Cálido</p>
+            <p class="text-[#2B2630] leading-snug">Matices dorados o melocotón, venas verdosas. Resalta con <strong>oro amarillo, bronce, coral y terracota</strong>.</p>
+          </div>
+          <div class="bg-[#F6EFEA] border border-[#D8C5BC] rounded-lg p-2.5">
+            <p class="font-bold text-[#6B5147] uppercase tracking-wider text-[10px] mb-0.5">Subtono Neutro</p>
+            <p class="text-[#2B2630] leading-snug">Equilibrio beige, venas azul-verdosas. Versatilidad total con <strong>oro rosa, champagne y mix de metales</strong>.</p>
+          </div>
+          <div class="bg-[#F1F1F7] border border-[#C6C7DC] rounded-lg p-2.5">
+            <p class="font-bold text-[#494C6B] uppercase tracking-wider text-[10px] mb-0.5">Subtono Frío</p>
+            <p class="text-[#2B2630] leading-snug">Base rosada o porcelana, venas azules/violáceas. Brilla con <strong>plata, oro blanco, malva y rosa frío</strong>.</p>
+          </div>
+        </div>
+
+        <br>
+
+           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 my-auto">
+
+         <figure class="real-img-frame mb-3">
+          <img
+            src="img/ejemplosubtonocalido.png"
+            data-filename="combinaciones_tonos_calidos.png"
+            alt="Combinaciones de tonos frios: rosas, fucsias, violetas, celestes, aquas y azules"
+            class="max-h-[78mm] w-auto object-contain"
+            onerror="manejarErrorImagen(this, 'img/combinaciones_tonos_calidos.png')"
+          />
+          
+         
+        </figure>
+
+         <figure class="real-img-frame mb-3">
+          <img
+            src="img/ejemplosubtonofrio.png"
+            data-filename="combinaciones_tonos_calidos.png"
+            alt="Combinaciones de tonos frios: rosas, fucsias, violetas, celestes, aquas y azules"
+            class="max-h-[78mm] w-auto object-contain"
+            onerror="manejarErrorImagen(this, 'img/combinaciones_tonos_calidos.png')"
+          />
+          
+         
+        </figure>
+
+        </div>
+
+        <!-- Pie de página -->
+        <div class="mt-auto pt-3 flex items-center justify-between text-[10px] text-[#5C5463] border-t border-[#6B3FA0]/15">
+          <span>Capítulo 01 • El Subtono de Piel</span>
+          <span class="font-semibold text-[#6B3FA0]">03</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PÁGINA 4: TEST PRÁCTICO, CHECKLIST Y REGLA DE ORO
+    ========================================================== -->
+    <section id="cap1-test" class="ebook-page">
+      <div class="page-content">
+        <!-- Encabezado -->
+        <div class="flex items-center justify-between border-b border-[#6B3FA0]/20 pb-3 mb-5">
+          <span class="text-[10px] uppercase tracking-[0.22em] text-[#6B3FA0] font-semibold">Capítulo 01 • Diagnóstico Personal</span>
+          <span class="font-script text-xl text-[#6B3FA0]">Lilas Marias</span>
+        </div>
+
+        <h3 class="font-serif-editorial text-3xl font-bold text-[#2B2630] mb-2">
+          Ejercicio Práctico: El test rápido frente al espejo
+        </h3>
+        <p class="text-[13px] text-[#5C5463] leading-relaxed mb-4">
+          Para identificar tu subtono con seguridad, realizá estas dos pruebas sencillas con el rostro limpio, sin maquillaje y frente a una ventana con <strong>luz natural</strong>:
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-5">
+          <div class="bg-white rounded-xl p-4 border border-[#6B3FA0]/15 shadow-sm">
+            <div class="flex items-center gap-2 mb-1.5">
+              <span class="w-6 h-6 rounded-full bg-[#6B3FA0] text-white text-xs font-bold flex items-center justify-center">1</span>
+              <h4 class="font-serif-editorial text-xl font-bold text-[#6B3FA0]">La prueba de la hoja blanca</h4>
+            </div>
+            <p class="text-[12px] text-[#2B2630] leading-relaxed">
+              Colocá una hoja de papel blanco puro debajo de tu mentón. Si tu rostro proyecta un reflejo <strong>amarillento o dorado</strong>, sos cálida; si se ve <strong>rosado o azulado</strong>, sos fría; si se ve equilibrado o beige suave sin dominar ninguno, sos neutra.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-xl p-4 border border-[#6B3FA0]/15 shadow-sm">
+            <div class="flex items-center gap-2 mb-1.5">
+              <span class="w-6 h-6 rounded-full bg-[#6B3FA0] text-white text-xs font-bold flex items-center justify-center">2</span>
+              <h4 class="font-serif-editorial text-xl font-bold text-[#6B3FA0]">El duelo de metales</h4>
+            </div>
+            <p class="text-[12px] text-[#2B2630] leading-relaxed">
+              Ponete una pulsera o un aro dorado de un lado y uno plateado del otro. Observá cuál de los dos <strong>"desaparece" integrándose con tu piel</strong> y suavizando tus líneas, y cuál parece "flotar" por encima endureciendo tus rasgos.
+            </p>
+          </div>
+        </div>
+
+        <!-- Checklist Interactiva de Autoevaluación -->
+        <div class="bg-[#F5F0E8] rounded-xl p-5 border border-[#6B3FA0]/20 mb-5">
+          <div class="flex items-center justify-between mb-3">
+            <h4 class="font-serif-editorial text-2xl font-bold text-[#2B2630]">
+              Tu Checklist de Autoevaluación
+            </h4>
+            <span class="text-[11px] text-[#6B3FA0] font-semibold bg-[#F1E9FA] px-3 py-0.5 rounded-full">
+              Marcá tus respuestas
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-[11.5px]">
+            <div class="bg-[#FDFBF7] p-3 rounded-lg border border-[#DFC49F]">
+              <p class="font-bold text-[#8A5A22] mb-2 uppercase tracking-wider text-[10px]">Indicadores Cálidos</p>
+              <label class="flex items-start gap-2 mb-2 cursor-pointer">
+                <input type="checkbox" class="custom-check subtono-check" data-type="calido">
+                <span>Mis venas se ven verdosas u oliva.</span>
+              </label>
+              <label class="flex items-start gap-2 mb-2 cursor-pointer">
+                <input type="checkbox" class="custom-check subtono-check" data-type="calido">
+                <span>Me bronceo fácil al tomar sol.</span>
+              </label>
+              <label class="flex items-start gap-2 cursor-pointer">
+                <input type="checkbox" class="custom-check subtono-check" data-type="calido">
+                <span>El oro amarillo ilumina mi piel.</span>
+              </label>
+            </div>
+
+            <div class="bg-[#FDFBF7] p-3 rounded-lg border border-[#D8C5BC]">
+              <p class="font-bold text-[#6B5147] mb-2 uppercase tracking-wider text-[10px]">Indicadores Neutros</p>
+              <label class="flex items-start gap-2 mb-2 cursor-pointer">
+                <input type="checkbox" class="custom-check subtono-check" data-type="neutro">
+                <span>Mis venas mezclan azul y verde.</span>
+              </label>
+              <label class="flex items-start gap-2 mb-2 cursor-pointer">
+                <input type="checkbox" class="custom-check subtono-check" data-type="neutro">
+                <span>Me bronceo de forma gradual.</span>
+              </label>
+              <label class="flex items-start gap-2 cursor-pointer">
+                <input type="checkbox" class="custom-check subtono-check" data-type="neutro">
+                <span>El oro rosa y el mix me sientan bien.</span>
+              </label>
+            </div>
+
+            <div class="bg-[#FDFBF7] p-3 rounded-lg border border-[#C6C7DC]">
+              <p class="font-bold text-[#494C6B] mb-2 uppercase tracking-wider text-[10px]">Indicadores Fríos</p>
+              <label class="flex items-start gap-2 mb-2 cursor-pointer">
+                <input type="checkbox" class="custom-check subtono-check" data-type="frio">
+                <span>Mis venas son azules o violáceas.</span>
+              </label>
+              <label class="flex items-start gap-2 mb-2 cursor-pointer">
+                <input type="checkbox" class="custom-check subtono-check" data-type="frio">
+                <span>Me enrojezco o quemo fácil al sol.</span>
+              </label>
+              <label class="flex items-start gap-2 cursor-pointer">
+                <input type="checkbox" class="custom-check subtono-check" data-type="frio">
+                <span>La plata y el oro blanco me dan luz.</span>
+              </label>
+            </div>
+          </div>
+
+          <div id="resultadoSubtono" class="mt-3 pt-3 border-t border-[#6B3FA0]/15 flex items-center justify-between text-xs">
+            <span class="text-[#5C5463]">Resultado sugerido: <strong id="textoResultado" class="text-[#6B3FA0]">Seleccioná tus opciones arriba para descubrir tu tendencia</strong></span>
+            <button onclick="limpiarChecklist()" class="no-print text-[11px] text-[#8C62BF] underline hover:text-[#6B3FA0]">Reiniciar</button>
+          </div>
+        </div>
+
+        <!-- Regla de Oro -->
+        <div class="bg-gradient-to-r from-[#6B3FA0] to-[#8C62BF] text-white rounded-xl p-4 shadow-md">
+          <p class="text-[10px] uppercase tracking-[0.25em] text-[#F1E9FA] font-semibold mb-1">
+            ✦ Regla de Oro para tus Compras
+          </p>
+          <p class="font-serif-editorial text-lg sm:text-xl leading-snug">
+            “El subtono cálido resalta con oro y coral; el neutro tiene versatilidad con oro rosa y mezclas; el frío destaca con plata, platino y destellos rosados fríos.”
+          </p>
+        </div>
+
+        <!-- Pie de página -->
+        <div class="mt-auto pt-4 flex items-center justify-between text-[10px] text-[#5C5463] border-t border-[#6B3FA0]/15">
+          <span>Lilas Marias • Asesoría de Imagen Integral</span>
+          <span class="font-semibold text-[#6B3FA0]">04</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PÁGINA 5: CAPÍTULO 2 — CARTILLA DE COLORIMETRÍA ESTACIONAL
+    ========================================================== -->
+    <section id="cap2-estaciones" class="ebook-page">
+      <div class="page-content">
+        <!-- Encabezado -->
+        <div class="flex items-center justify-between border-b border-[#6B3FA0]/20 pb-3 mb-4">
+          <span class="text-[10px] uppercase tracking-[0.22em] text-[#6B3FA0] font-semibold">Capítulo 02 • Análisis Estacional</span>
+          <span class="font-script text-xl text-[#6B3FA0]">Lilas Marias</span>
+        </div>
+
+        <h2 class="font-serif-editorial text-3xl font-bold text-[#2B2630] leading-tight mb-2">
+          Las 4 Estaciones: Tu mapa completo de color
+        </h2>
+        <p class="text-[12.5px] text-[#5C5463] leading-relaxed mb-3">
+          Una vez definido si tu base es cálida o fría, sumamos dos variables clave: <strong>luminosidad</strong> (colores claros vs. profundos) e <strong>intensidad</strong> (colores suaves vs. saturados). Así nacen las cuatro estaciones de la colorimetría personal:
+        </p>
+
+        <!-- Tu Infografía Real: Cartilla de Colorimetría (Las 4 Estaciones) -->
+        <figure class="real-img-frame my-auto">
+          <img
+            src="img/cartilla_colorimetria.jpeg"
+            data-filename="cartilla_colorimetria.jpeg"
+            alt="Cartilla de Colorimetría - Análisis de Color Estacional Las 4 Estaciones"
+            class="max-h-[188mm] w-auto object-contain"
+            onerror="manejarErrorImagen(this, 'img/cartilla_colorimetria.jpeg')"
+          />
+          <figcaption class="text-[10px] text-[#5C5463] mt-1.5 font-medium text-center">
+            Cartilla comparativa de temperatura, joyería y colores clave por estación • Lilas Marias
+          </figcaption>
+        </figure>
+
+        <!-- Pie de página -->
+        <div class="mt-auto pt-3 flex items-center justify-between text-[10px] text-[#5C5463] border-t border-[#6B3FA0]/15">
+          <span>Capítulo 02 • Cartilla de Colorimetría Estacional</span>
+          <span class="font-semibold text-[#6B3FA0]">05</span>
+        </div>
+      </div>
+    </section>
+
+     <!-- =========================================================
+         PÁGINA 07: TEST INTERACTIVO — DESCUBRÍ TU ESTACIÓN
+    ========================================================== -->
+    <section id="test-estacion" class="ebook-page">
+      <div class="page-content">
+        <!-- Encabezado -->
+        <div class="flex items-center justify-between border-b border-[#6B3FA0]/20 pb-3 mb-3.5">
+          <span class="text-[10px] uppercase tracking-[0.22em] text-[#6B3FA0] font-semibold">Guía Práctica • Diagnóstico Estacional</span>
+          <span class="font-script text-xl text-[#6B3FA0]">Lilas Marias</span>
+        </div>
+
+        <h3 class="font-serif-editorial text-2xl sm:text-3xl font-bold text-[#2B2630] leading-tight mb-1">
+          Test de Estación: Descubrí tu Paleta Ideal
+        </h3>
+        <p class="text-[11.5px] text-[#5C5463] leading-relaxed mb-3">
+          Elegí en cada rasgo natural la opción que mejor te describa (sin maquillaje ni tintura reciente, idealmente a luz natural). El test sumará puntos entre <strong>Primavera, Verano, Otoño e Invierno</strong> para orientar tu estación:
+        </p>
+
+        <!-- Formulario del Test Estacional -->
+        <div class="bg-white border border-[#6B3FA0]/25 rounded-xl p-3.5 shadow-sm mb-3">
+          <div class="flex items-center justify-between mb-2.5">
+            <h4 class="font-serif-editorial text-lg font-bold text-[#2B2630]">
+              Cuestionario de Rasgos Colorimétricos
+            </h4>
+            <button onclick="limpiarTestEstacion()" class="no-print text-[11px] text-[#8C62BF] underline hover:text-[#6B3FA0]">
+              Reiniciar test
+            </button>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-[11px] mb-3">
+            <!-- 1. Subtono de piel -->
+            <div>
+              <label for="estSubtono" class="block font-semibold text-[#5C5463] mb-1">
+                1. Subtono de piel y reacción al sol
+              </label>
+              <select
+                id="estSubtono"
+                onchange="calcularEstacionTest()"
+                class="w-full px-2.5 py-1.5 border border-[#6B3FA0]/30 rounded-lg bg-[#FDFBF7] text-[#2B2630] focus:outline-none focus:border-[#6B3FA0]"
+              >
+                <option value="">Seleccioná una opción...</option>
+                <option value="primavera">Cálido luminoso (matiz dorado/durazno; broncea fácil)</option>
+                <option value="otono">Cálido profundo (matiz dorado/oliva; broncea con facilidad)</option>
+                <option value="verano">Frío suave (matiz rosado/ceniza; se quema o enrojece suave)</option>
+                <option value="invierno">Frío contrastado (matiz rosado/azulado/oliva frío; se quema o broncea intenso)</option>
+              </select>
+            </div>
+
+            <!-- 2. Color natural del cabello -->
+            <div>
+              <label for="estCabello" class="block font-semibold text-[#5C5463] mb-1">
+                2. Color natural del cabello (y reflejos)
+              </label>
+              <select
+                id="estCabello"
+                onchange="calcularEstacionTest()"
+                class="w-full px-2.5 py-1.5 border border-[#6B3FA0]/30 rounded-lg bg-[#FDFBF7] text-[#2B2630] focus:outline-none focus:border-[#6B3FA0]"
+              >
+                <option value="">Seleccioná una opción...</option>
+                <option value="primavera">Rubio dorado, miel, fresa o castaño claro cálido</option>
+                <option value="verano">Rubio ceniza, platino suave o castaño ceniza/ratón</option>
+                <option value="otono">Castaño medio/oscuro cálido, cobrizo, caoba o pelirrojo</option>
+                <option value="invierno">Negro azabache, castaño muy oscuro profundo o canoso/plata marcado</option>
+              </select>
+            </div>
+
+            <!-- 3. Color de ojos -->
+            <div>
+              <label for="estOjos" class="block font-semibold text-[#5C5463] mb-1">
+                3. Color e intensidad de los ojos
+              </label>
+              <select
+                id="estOjos"
+                onchange="calcularEstacionTest()"
+                class="w-full px-2.5 py-1.5 border border-[#6B3FA0]/30 rounded-lg bg-[#FDFBF7] text-[#2B2630] focus:outline-none focus:border-[#6B3FA0]"
+              >
+                <option value="">Seleccioná una opción...</option>
+                <option value="primavera">Turquesa, verde claro/esmeralda luminoso, miel o celeste claro</option>
+                <option value="verano">Celeste suave, grisáceo, azul gris o avellana/marrón suave</option>
+                <option value="otono">Ámbar, verde oliva, avellana cálido o marrón oscuro terroso</option>
+                <option value="invierno">Marrón muy oscuro/negro intenso, azul profundo o gris frío</option>
+              </select>
+            </div>
+
+            <!-- 4. Pecas y contraste general -->
+            <div>
+              <label for="estPecasContraste" class="block font-semibold text-[#5C5463] mb-1">
+                4. Pecas, lunares y contraste de rasgos
+              </label>
+              <select
+                id="estPecasContraste"
+                onchange="calcularEstacionTest()"
+                class="w-full px-2.5 py-1.5 border border-[#6B3FA0]/30 rounded-lg bg-[#FDFBF7] text-[#2B2630] focus:outline-none focus:border-[#6B3FA0]"
+              >
+                <option value="">Seleccioná una opción...</option>
+                <option value="primavera">Pecas doradas o miel suaves; contraste medio-claro y luminoso</option>
+                <option value="verano">Sin pecas o muy sutiles; contraste bajo y difuminado</option>
+                <option value="otono">Pecas marrones, cobrizas o doradas; contraste medio-profundo</option>
+                <option value="invierno">Sin pecas (o muy pocas); alto contraste entre piel, cejas/pelo y ojos</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Resultado del Test -->
+          <div id="resultadoEstacionBox" class="bg-[#F5F0E8] rounded-lg p-3 border border-[#6B3FA0]/15">
+            <p class="text-[10px] uppercase tracking-wider font-bold text-[#6B3FA0] mb-0.5">
+              Diagnóstico Colorimétrico Orientativo
+            </p>
+            <p id="textoEstacionResultado" class="text-[12.5px] font-semibold text-[#2B2630]">
+              Seleccioná tus características en los 4 campos para descubrir tu estación predominante.
+            </p>
+            <p id="detalleEstacionResultado" class="text-[11px] text-[#5C5463] mt-1 leading-snug">
+              Recordá que las estaciones cálidas (Primavera y Otoño) armonizan con oro y tonos cálidos; las frías (Verano e Invierno), con plata y tonos fríos.
+            </p>
+          </div>
+        </div>
+
+        <!-- Resumen rápido de las 4 estaciones -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-[10.5px] mb-3">
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-lg p-2">
+            <p class="font-bold text-[#6B3FA0]">Primavera • Cálida, Brillante y Luminosa</p>
+            <p class="text-[#2B2630] leading-snug">Coral, durazno, dorado, verde manzana y turquesa. Metal: oro.</p>
+          </div>
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-lg p-2">
+            <p class="font-bold text-[#6B3FA0]">Verano • Fría, Suave y Empolvada</p>
+            <p class="text-[#2B2630] leading-snug">Rosa pastel, lavanda, celeste, malva y gris perla. Metal: plata.</p>
+          </div>
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-lg p-2">
+            <p class="font-bold text-[#6B3FA0]">Otoño • Cálida, Profunda y Terrosa</p>
+            <p class="text-[#2B2630] leading-snug">Terracota, oliva, mostaza, marrón chocolate y canela. Metal: oro y bronce.</p>
+          </div>
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-lg p-2">
+            <p class="font-bold text-[#6B3FA0]">Invierno • Fría, Intensa y Contrastante</p>
+            <p class="text-[#2B2630] leading-snug">Negro, blanco óptico, fucsia, rojo rubí, azul eléctrico y esmeralda. Metal: plata y oro blanco.</p>
+          </div>
+        </div>
+
+        <div class="bg-gradient-to-r from-[#6B3FA0] to-[#8C62BF] text-white rounded-xl p-3 shadow-md">
+          <p class="text-[9.5px] uppercase tracking-[0.25em] text-[#F1E9FA] font-semibold mb-0.5">
+            ✦ Consejo de Asesoría
+          </p>
+          <p class="font-serif-editorial text-sm sm:text-base leading-snug">
+            “Si tenés rasgos mixtos entre dos estaciones, probá acercar pañuelos o prendas de ambas paletas al rostro con luz natural y observá cuál te ilumina más.”
+          </p>
+        </div>
+
+        <!-- Pie de página -->
+        <div class="mt-auto pt-3 flex items-center justify-between text-[10px] text-[#5C5463] border-t border-[#6B3FA0]/15">
+          <span>Lilas Marias • Test Interactivo de Colorimetría Estacional</span>
+          <span class="font-semibold text-[#6B3FA0]">07</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PÁGINA 6: CAPÍTULO 2 — LAS 4 PALETAS PANTONE REALES DE LILAS MARIAS
+    ========================================================== -->
+    <section id="cap2-paletas" class="ebook-page">
+      <div class="page-content">
+        <!-- Encabezado -->
+        <div class="flex items-center justify-between border-b border-[#6B3FA0]/20 pb-3 mb-4">
+          <span class="text-[10px] uppercase tracking-[0.22em] text-[#6B3FA0] font-semibold">Capítulo 02 • Abanicos de Color</span>
+          <span class="font-script text-xl text-[#6B3FA0]">Lilas Marias</span>
+        </div>
+
+        <h3 class="font-serif-editorial text-2xl sm:text-3xl font-bold text-[#2B2630] leading-tight mb-1.5">
+          Tus Abanicos de Color Reales
+        </h3>
+        <p class="text-[12px] text-[#5C5463] leading-relaxed mb-3.5">
+          Cada estación cuenta con su propia pantonera profesional de <strong>Lilas Marias</strong> diseñada para acompañarte al momento de elegir tus prendas, accesorios y maquillaje:
+        </p>
+
+        <!-- Grilla 2x2 con tus 4 fotos reales de abanicos Pantone -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 my-auto">
+          <!-- Paleta Primavera -->
+          <div class="bg-[#FBF4EA] border border-[#DFC49F] rounded-xl p-2.5 flex flex-col">
+            <div class="real-img-frame mb-2">
+              <img
+                src="img/primavera.jpeg"
+                data-filename="primavera.jpeg"
+                alt="Paleta Primavera - Lilas Marias"
+                class="max-h-[68mm] w-auto object-contain"
+                onerror="manejarErrorImagen(this, 'img/primavera.jpeg')"
+              />
+            </div>
+            <h4 class="font-serif-editorial text-base font-bold text-[#8A5A22]">Paleta Primavera (Fuego)</h4>
+            <p class="text-[11px] text-[#2B2630] leading-snug mt-0.5">
+              Tonos cálidos, claros y vibrantes: coral, durazno, verde manzana, turquesa luminoso y amarillos dorados.
+            </p>
+          </div>
+
+          <!-- Paleta Verano -->
+          <div class="bg-[#F1F1F7] border border-[#C6C7DC] rounded-xl p-2.5 flex flex-col">
+            <div class="real-img-frame mb-2">
+              <img
+                src="img/verano.jpeg"
+                data-filename="verano.jpeg"
+                alt="Paleta Verano - Lilas Marias"
+                class="max-h-[68mm] w-auto object-contain"
+                onerror="manejarErrorImagen(this, 'img/verano.jpeg')"
+              />
+            </div>
+            <h4 class="font-serif-editorial text-base font-bold text-[#494C6B]">Paleta Verano (Agua)</h4>
+            <p class="text-[11px] text-[#2B2630] leading-snug mt-0.5">
+              Tonos fríos, suaves y empolvados: rosa pastel, lavanda, azul cielo, gris perla, verde agua y malva.
+            </p>
+          </div>
+
+          <!-- Paleta Otoño -->
+          <div class="bg-[#F6EFEA] border border-[#D8C5BC] rounded-xl p-2.5 flex flex-col">
+            <div class="real-img-frame mb-2">
+              <img
+                src="img/otono.jpeg"
+                data-filename="otono.jpeg"
+                alt="Paleta Otoño - Lilas Marias"
+                class="max-h-[68mm] w-auto object-contain"
+                onerror="manejarErrorImagen(this, 'img/otono.jpeg')"
+              />
+            </div>
+            <h4 class="font-serif-editorial text-base font-bold text-[#6E4220]">Paleta Otoño (Tierra)</h4>
+            <p class="text-[11px] text-[#2B2630] leading-snug mt-0.5">
+              Tonos cálidos, profundos y terrosos: terracota, verde oliva, mostaza, ocre, canela y marrón chocolate.
+            </p>
+          </div>
+
+          <!-- Paleta Invierno -->
+          <div class="bg-[#F1E9FA] border border-[#C8B2E6] rounded-xl p-2.5 flex flex-col">
+            <div class="real-img-frame mb-2">
+              <img
+                src="img/invierno.jpeg"
+                data-filename="invierno.jpeg"
+                alt="Paleta Invierno - Lilas Marias"
+                class="max-h-[68mm] w-auto object-contain"
+                onerror="manejarErrorImagen(this, 'img/invierno.jpeg')"
+              />
+            </div>
+            <h4 class="font-serif-editorial text-base font-bold text-[#6B3FA0]">Paleta Invierno (Aire)</h4>
+            <p class="text-[11px] text-[#2B2630] leading-snug mt-0.5">
+              Tonos fríos, puros y de alto contraste: azul eléctrico, fucsia, verde esmeralda, violeta, blanco óptico y negro.
+            </p>
+          </div>
+        </div>
+
+        <!-- Pie de página -->
+        <div class="mt-auto pt-3 flex items-center justify-between text-[10px] text-[#5C5463] border-t border-[#6B3FA0]/15">
+          <span>Lilas Marias • Pantoneras Oficiales de Colorimetría</span>
+          <span class="font-semibold text-[#6B3FA0]">06</span>
+        </div>
+      </div>
+    </section>
+
+     <!-- Pie de página -->
+        <div class="mt-auto pt-3 flex items-center justify-between text-[10px] text-[#5C5463] border-t border-[#6B3FA0]/15">
+          <span>Lilas Marias • Guía de Visagismo y Accesorios</span>
+          <span class="font-semibold text-[#6B3FA0]">08</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PÁGINA 9: EJERCICIO PRÁCTICO — MEDIDAS DE CUERPO Y SILUETA
+    ========================================================== -->
+    <section id="medidas-cuerpo-rostro" class="ebook-page">
+      <div class="page-content">
+        <!-- Encabezado -->
+        <div class="flex items-center justify-between border-b border-[#6B3FA0]/20 pb-3 mb-4">
+          <span class="text-[10px] uppercase tracking-[0.22em] text-[#6B3FA0] font-semibold">Guía Práctica • Diagnóstico por Medidas</span>
+          <span class="font-script text-xl text-[#6B3FA0]">Lilas Marias</span>
+        </div>
+
+        <h2 class="font-serif-editorial text-3xl font-bold text-[#2B2630] leading-tight mb-1.5">
+          Ejercicio Práctico: Descubrí tu Silueta con Medidas
+        </h2>
+        <p class="text-[12px] text-[#5C5463] leading-relaxed mb-3.5">
+          Para evitar dudas frente al espejo, medí tu contorno con una cinta métrica (sin ajustar ni apretar, sobre ropa fina o al cuerpo) y completá los valores en centímetros. El sistema comparará automáticamente la <strong>relación entre hombros, cintura y cadera</strong>:
+        </p>
+
+        <!-- Instrucciones de medición corporal -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 mb-3.5 text-[11px]">
+          <div class="bg-[#F5F0E8] border border-[#6B3FA0]/20 rounded-lg p-2.5">
+            <p class="font-bold text-[#6B3FA0] mb-0.5">1. Contorno de Hombros</p>
+            <p class="text-[#2B2630] leading-snug">Pasá la cinta alrededor de la parte más ancha de tus hombros y omóplatos, paralela al piso.</p>
+          </div>
+          <div class="bg-[#F5F0E8] border border-[#6B3FA0]/20 rounded-lg p-2.5">
+            <p class="font-bold text-[#6B3FA0] mb-0.5">2. Contorno de Cintura</p>
+            <p class="text-[#2B2630] leading-snug">Medí en la zona más estrecha del torso (unos dedos por encima del ombligo), respirando con normalidad.</p>
+          </div>
+          <div class="bg-[#F5F0E8] border border-[#6B3FA0]/20 rounded-lg p-2.5">
+            <p class="font-bold text-[#6B3FA0] mb-0.5">3. Contorno de Cadera</p>
+            <p class="text-[#2B2630] leading-snug">Rodéá la zona más prominente de los glúteos y caderas, manteniendo la cinta horizontal.</p>
+          </div>
+        </div>
+
+        <!-- Formulario interactivo de medidas corporales -->
+        <div class="bg-white border border-[#6B3FA0]/25 rounded-xl p-4 shadow-sm mb-3.5">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="font-serif-editorial text-xl font-bold text-[#2B2630]">
+              Calculadora de Proporción Corporal
+            </h3>
+            <button onclick="limpiarMedidasCuerpo()" class="no-print text-[11px] text-[#8C62BF] underline hover:text-[#6B3FA0]">
+              Limpiar datos
+            </button>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-3">
+            <div>
+              <label for="medHombros" class="block text-[11px] font-semibold text-[#5C5463] mb-1">
+                Hombros (cm)
+              </label>
+              <input
+                type="number"
+                id="medHombros"
+                min="50"
+                max="180"
+                step="0.5"
+                placeholder="Ej: 96"
+                oninput="calcularSiluetaPorMedidas()"
+                class="w-full px-3 py-2 text-sm border border-[#6B3FA0]/30 rounded-lg bg-[#FDFBF7] text-[#2B2630] focus:outline-none focus:border-[#6B3FA0]"
+              />
+            </div>
+
+            <div>
+              <label for="medCintura" class="block text-[11px] font-semibold text-[#5C5463] mb-1">
+                Cintura (cm)
+              </label>
+              <input
+                type="number"
+                id="medCintura"
+                min="40"
+                max="170"
+                step="0.5"
+                placeholder="Ej: 70"
+                oninput="calcularSiluetaPorMedidas()"
+                class="w-full px-3 py-2 text-sm border border-[#6B3FA0]/30 rounded-lg bg-[#FDFBF7] text-[#2B2630] focus:outline-none focus:border-[#6B3FA0]"
+              />
+            </div>
+
+            <div>
+              <label for="medCadera" class="block text-[11px] font-semibold text-[#5C5463] mb-1">
+                Cadera (cm)
+              </label>
+              <input
+                type="number"
+                id="medCadera"
+                min="55"
+                max="190"
+                step="0.5"
+                placeholder="Ej: 98"
+                oninput="calcularSiluetaPorMedidas()"
+                class="w-full px-3 py-2 text-sm border border-[#6B3FA0]/30 rounded-lg bg-[#FDFBF7] text-[#2B2630] focus:outline-none focus:border-[#6B3FA0]"
+              />
+            </div>
+          </div>
+
+          <div id="resultadoSiluetaBox" class="bg-[#F5F0E8] rounded-lg p-3 border border-[#6B3FA0]/15">
+            <p class="text-[10px] uppercase tracking-wider font-bold text-[#6B3FA0] mb-0.5">
+              Análisis de Proporción y Silueta
+            </p>
+            <p id="textoSiluetaResultado" class="text-[12.5px] font-semibold text-[#2B2630]">
+              Ingresá tus medidas de hombros, cintura y cadera para ver la relación entre ellas.
+            </p>
+            <p id="detalleSiluetaResultado" class="text-[11px] text-[#5C5463] mt-1 leading-snug">
+              Regla orientativa: diferencia menor a 5 cm entre hombros y cadera indica equilibrio vertical o reloj de arena; diferencia de 5 cm o más a favor de cadera sugiere Triángulo (Pera) y a favor de hombros, Triángulo Invertido.
+            </p>
+          </div>
+        </div>
+
+        <!-- Tabla de referencia rápida de proporciones -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-[11px] mb-3">
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-lg p-2.5">
+            <p class="font-bold text-[#6B3FA0] mb-0.5">Reloj de Arena</p>
+            <p class="text-[#2B2630] leading-snug">Hombros y cadera tienen medidas similares (diferencia menor a 5 cm) y la cintura es claramente más estrecha (al menos 18–20 cm menos).</p>
+          </div>
+
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-lg p-2.5">
+            <p class="font-bold text-[#6B3FA0] mb-0.5">Rectángulo</p>
+            <p class="text-[#2B2630] leading-snug">Hombros, cintura y cadera tienen medidas bastante parejas; la cintura mide menos de 18 cm por debajo de hombros y cadera.</p>
+          </div>
+
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-lg p-2.5">
+            <p class="font-bold text-[#6B3FA0] mb-0.5">Triángulo (Pera)</p>
+            <p class="text-[#2B2630] leading-snug">La cadera supera en 5 cm o más al contorno de hombros, con cintura definida o suavemente marcada.</p>
+          </div>
+
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-lg p-2.5">
+            <p class="font-bold text-[#6B3FA0] mb-0.5">Triángulo Invertido / Oval</p>
+            <p class="text-[#2B2630] leading-snug">Si hombros superan en 5 cm o más a la cadera, tiende a Triángulo Invertido; si la cintura es igual o mayor que hombros y cadera, tiende a Oval.</p>
+          </div>
+        </div>
+
+        <div class="bg-gradient-to-r from-[#6B3FA0] to-[#8C62BF] text-white rounded-xl p-3 shadow-md">
+          <p class="text-[9.5px] uppercase tracking-[0.25em] text-[#F1E9FA] font-semibold mb-0.5">
+            ✦ Nota de Asesoría
+          </p>
+          <p class="font-serif-editorial text-sm sm:text-base leading-snug">
+            “Los números son una guía orientativa: observá siempre cómo caen las prendas en tu cuerpo real y elegí lo que te haga sentir cómoda y favorecida.”
+          </p>
+        </div>
+
+        <!-- Pie de página -->
+        <div class="mt-auto pt-3 flex items-center justify-between text-[10px] text-[#5C5463] border-t border-[#6B3FA0]/15">
+          <span>Lilas Marias • Ejercicio de Medidas Corporales</span>
+          <span class="font-semibold text-[#6B3FA0]">09</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PÁGINA 10: EJERCICIO PRÁCTICO — MEDIDAS DE ROSTRO Y VISAGISMO
+    ========================================================== -->
+    <section id="medidas-rostro" class="ebook-page">
+      <div class="page-content">
+        <!-- Encabezado -->
+        <div class="flex items-center justify-between border-b border-[#6B3FA0]/20 pb-3 mb-4">
+          <span class="text-[10px] uppercase tracking-[0.22em] text-[#6B3FA0] font-semibold">Guía Práctica • Proporción Facial</span>
+          <span class="font-script text-xl text-[#6B3FA0]">Lilas Marias</span>
+        </div>
+
+        <h3 class="font-serif-editorial text-2xl sm:text-3xl font-bold text-[#2B2630] leading-tight mb-1.5">
+          Ejercicio Práctico: Determiná la Forma de tu Rostro
+        </h3>
+        <p class="text-[12px] text-[#5C5463] leading-relaxed mb-3.5">
+          Frente a un espejo y con el cabello recogido hacia atrás, usá una regla o cinta métrica suave para medir cuatro puntos clave (en centímetros o milímetros). Comparar el <strong>largo total</strong> con el <strong>ancho mayor</strong> y la <strong>mandíbula</strong> te ayudará a identificar tu forma:
+        </p>
+
+        <!-- Instrucciones de medición facial -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mb-3.5 text-[11px]">
+          <div class="bg-[#F5F0E8] border border-[#6B3FA0]/20 rounded-lg p-2.5">
+            <p class="font-bold text-[#6B3FA0] mb-0.5">1. Largo Total del Rostro</p>
+            <p class="text-[#2B2630] leading-snug">Desde el nacimiento central del cabello en la frente hasta la punta inferior del mentón.</p>
+          </div>
+          <div class="bg-[#F5F0E8] border border-[#6B3FA0]/20 rounded-lg p-2.5">
+            <p class="font-bold text-[#6B3FA0] mb-0.5">2. Ancho de Frente</p>
+            <p class="text-[#2B2630] leading-snug">De un extremo a otro de la frente, aproximadamente a mitad de camino entre las cejas y la línea del cabello.</p>
+          </div>
+          <div class="bg-[#F5F0E8] border border-[#6B3FA0]/20 rounded-lg p-2.5">
+            <p class="font-bold text-[#6B3FA0] mb-0.5">3. Ancho de Pómulos</p>
+            <p class="text-[#2B2630] leading-snug">Entre los puntos más salientes de ambos pómulos (justo debajo de la esquina externa de los ojos).</p>
+          </div>
+          <div class="bg-[#F5F0E8] border border-[#6B3FA0]/20 rounded-lg p-2.5">
+            <p class="font-bold text-[#6B3FA0] mb-0.5">4. Ancho de Mandíbula</p>
+            <p class="text-[#2B2630] leading-snug">Desde la punta del mentón hasta el ángulo inferior de la mandíbula (multiplicá por 2 para el ancho total).</p>
+          </div>
+        </div>
+
+        <!-- Formulario interactivo de medidas faciales -->
+        <div class="bg-white border border-[#6B3FA0]/25 rounded-xl p-4 shadow-sm mb-3.5">
+          <div class="flex items-center justify-between mb-3">
+            <h4 class="font-serif-editorial text-xl font-bold text-[#2B2630]">
+              Calculadora de Proporción Facial
+            </h4>
+            <button onclick="limpiarMedidasRostro()" class="no-print text-[11px] text-[#8C62BF] underline hover:text-[#6B3FA0]">
+              Limpiar datos
+            </button>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 mb-3">
+            <div>
+              <label for="medLargoRostro" class="block text-[10.5px] font-semibold text-[#5C5463] mb-1">
+                Largo total (cm)
+              </label>
+              <input
+                type="number"
+                id="medLargoRostro"
+                min="8"
+                max="30"
+                step="0.1"
+                placeholder="Ej: 18.5"
+                oninput="calcularRostroPorMedidas()"
+                class="w-full px-2.5 py-1.5 text-sm border border-[#6B3FA0]/30 rounded-lg bg-[#FDFBF7] text-[#2B2630] focus:outline-none focus:border-[#6B3FA0]"
+              />
+            </div>
+
+            <div>
+              <label for="medFrente" class="block text-[10.5px] font-semibold text-[#5C5463] mb-1">
+                Frente (cm)
+              </label>
+              <input
+                type="number"
+                id="medFrente"
+                min="5"
+                max="25"
+                step="0.1"
+                placeholder="Ej: 12.0"
+                oninput="calcularRostroPorMedidas()"
+                class="w-full px-2.5 py-1.5 text-sm border border-[#6B3FA0]/30 rounded-lg bg-[#FDFBF7] text-[#2B2630] focus:outline-none focus:border-[#6B3FA0]"
+              />
+            </div>
+
+            <div>
+              <label for="medPomulos" class="block text-[10.5px] font-semibold text-[#5C5463] mb-1">
+                Pómulos (cm)
+              </label>
+              <input
+                type="number"
+                id="medPomulos"
+                min="5"
+                max="25"
+                step="0.1"
+                placeholder="Ej: 13.5"
+                oninput="calcularRostroPorMedidas()"
+                class="w-full px-2.5 py-1.5 text-sm border border-[#6B3FA0]/30 rounded-lg bg-[#FDFBF7] text-[#2B2630] focus:outline-none focus:border-[#6B3FA0]"
+              />
+            </div>
+
+            <div>
+              <label for="medMandibula" class="block text-[10.5px] font-semibold text-[#5C5463] mb-1">
+                Mandíbula (cm)
+              </label>
+              <input
+                type="number"
+                id="medMandibula"
+                min="5"
+                max="25"
+                step="0.1"
+                placeholder="Ej: 11.0"
+                oninput="calcularRostroPorMedidas()"
+                class="w-full px-2.5 py-1.5 text-sm border border-[#6B3FA0]/30 rounded-lg bg-[#FDFBF7] text-[#2B2630] focus:outline-none focus:border-[#6B3FA0]"
+              />
+            </div>
+          </div>
+
+          <div id="resultadoRostroBox" class="bg-[#F5F0E8] rounded-lg p-3 border border-[#6B3FA0]/15">
+            <p class="text-[10px] uppercase tracking-wider font-bold text-[#6B3FA0] mb-0.5">
+              Resultado de Relación Facial
+            </p>
+            <p id="textoRostroResultado" class="text-[12.5px] font-semibold text-[#2B2630]">
+              Completá las medidas de largo, frente, pómulos y mandíbula para orientar la forma de tu rostro.
+            </p>
+            <p id="detalleRostroResultado" class="text-[11px] text-[#5C5463] mt-1 leading-snug">
+              Relación orientativa: cuando el largo supera al ancho mayor en más de 1.5x, tiende a Alargado/Rectangular; cuando largo y ancho son cercanos, tiende a Redondo o Cuadrado.
+            </p>
+          </div>
+        </div>
+
+        <!-- Claves rápidas de lectura facial -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-[11px] mb-3">
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-lg p-2.5">
+            <p class="font-bold text-[#6B3FA0] mb-0.5">Redondo vs. Cuadrado</p>
+            <p class="text-[#2B2630] leading-snug">En ambos el largo y el ancho son parecidos; si la mandíbula y esquinas son suaves y curvas, es <strong>Redondo</strong>; si son marcadas y angulosas, es <strong>Cuadrado</strong>.</p>
+          </div>
+
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-lg p-2.5">
+            <p class="font-bold text-[#6B3FA0] mb-0.5">Ovalado vs. Alargado / Rectangular</p>
+            <p class="text-[#2B2630] leading-snug">El <strong>Ovalado</strong> es más largo que ancho con pómulos levemente más anchos que frente y mandíbula suave; el <strong>Alargado/Rectangular</strong> acentúa más la longitud vertical.</p>
+          </div>
+
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-lg p-2.5">
+            <p class="font-bold text-[#6B3FA0] mb-0.5">Corazón / Triángulo Invertido</p>
+            <p class="text-[#2B2630] leading-snug">La frente (o zona superior) es la medida más ancha y se va afinando hacia un mentón más estrecho o puntiagudo.</p>
+          </div>
+
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-lg p-2.5">
+            <p class="font-bold text-[#6B3FA0] mb-0.5">Diamante</p>
+            <p class="text-[#2B2630] leading-snug">Los <strong>pómulos</strong> son el punto más ancho del rostro, mientras que la frente y la mandíbula son más estrechas.</p>
+          </div>
+        </div>
+
+        <div class="bg-gradient-to-r from-[#6B3FA0] to-[#8C62BF] text-white rounded-xl p-3 shadow-md">
+          <p class="text-[9.5px] uppercase tracking-[0.25em] text-[#F1E9FA] font-semibold mb-0.5">
+            ✦ Conexión con tus Accesorios
+          </p>
+          <p class="font-serif-editorial text-sm sm:text-base leading-snug">
+            “Una vez identificada la forma de tu rostro, volvé a la guía de visagismo para elegir el largo y volumen de aros y collares que mejor equilibren tus rasgos.”
+          </p>
+        </div>
+
+        <!-- Pie de página -->
+        <div class="mt-auto pt-3 flex items-center justify-between text-[10px] text-[#5C5463] border-t border-[#6B3FA0]/15">
+          <span>Lilas Marias • Ejercicio de Medidas Faciales</span>
+          <span class="font-semibold text-[#6B3FA0]">10</span>
+        </div>
+      </div>
+    </section>
+
+    
+    <!-- =========================================================
+         PÁGINA 7: CAPÍTULO 3 — VISAGISMO: FORMA DEL ROSTRO Y ACCESORIOS
+    ========================================================== -->
+    <section id="cap3-rostro" class="ebook-page">
+      <div class="page-content">
+        <!-- Encabezado -->
+        <div class="flex items-center justify-between border-b border-[#6B3FA0]/20 pb-3 mb-4">
+          <span class="text-[10px] uppercase tracking-[0.22em] text-[#6B3FA0] font-semibold">Capítulo 03 • Visagismo & Accesorios</span>
+          <span class="font-script text-xl text-[#6B3FA0]">Lilas Marias</span>
+        </div>
+
+        <h2 class="font-serif-editorial text-3xl font-bold text-[#2B2630] leading-tight mb-2">
+          La Forma de tu Rostro y el Poder de los Accesorios
+        </h2>
+        <p class="text-[12.5px] text-[#5C5463] leading-relaxed mb-3.5">
+          Así como el subtono define qué metal ilumina tu piel, el <strong>visagismo</strong> estudia las proporciones geométricas de tu rostro para elegir accesorios que armonicen tus facciones. Los aros y collares enmarcan directamente tu expresión: bien elegidos, <strong>estilizan, suavizan ángulos y equilibran volúmenes</strong> al instante.
+        </p>
+
+        <!-- Tus 2 Infografías Reales de Forma del Rostro y Visagismo en Aros -->
+        <div class="grid grid-cols-1 gap-3.5 my-auto">
+          <figure class="real-img-frame m-0">
+            <img
+              src="img/Guía de formas del rostro.png"
+              data-filename="forma_rostro.jpeg"
+              alt="Descubre la Forma de tu Rostro - Diamante, Cuadrado, Redondo, Ovalado, Corazón, Rectangular"
+              class="max-h-[144mm] w-auto object-contain"
+              onerror="manejarErrorImagen(this, 'img/forma_rostro.jpeg')"
+            />
+            <figcaption class="text-[10px] text-[#5C5463] mt-1.5 font-medium text-center">
+              Identificación de proporciones: frente, pómulos y línea mandibular
+            </figcaption>
+          </figure>
+
+            <p class="text-[12.5px] text-[#5C5463] leading-relaxed mb-3.5">
+
+    La forma del rostro es un elemento fundamental a tener en cuenta al momento de elegir accesorios, ya que influye directamente en la manera en que estos interactúan con nuestras facciones, proporciones y rasgos personales. Los accesorios que se ubican cerca de la cara, como los aros, las hebillas, vinchas y collares, tienen un protagonismo especial porque pueden modificar visualmente el equilibrio del rostro, destacar determinados rasgos, suavizar líneas, generar contrastes o aportar armonía al conjunto. La elección adecuada de sus formas, tamaños, volúmenes, largos, colores y materiales permite acompañar las proporciones naturales y potenciar la expresión personal. Por ejemplo, ciertos diseños pueden alargar visualmente un rostro, aportar amplitud, destacar los pómulos o dirigir la atención hacia determinados puntos. Sin embargo, no se trata de establecer reglas rígidas ni de limitar la elección a un tipo de rostro, sino de comprender cómo funcionan las formas y los volúmenes para contar con más herramientas al momento de elegir. Conocer nuestro rostro y entender la relación que establece con los accesorios nos permite tomar decisiones más conscientes, explorar diferentes estilos y construir una imagen personal coherente, equilibrada y auténtica, donde cada pieza no sea solamente un complemento decorativo, sino también un recurso de expresión, diseño y comunicación de nuestra identidad.
+  </p>
+
+        
+        </div>
+
+        <!-- Principio Clave de Visagismo -->
+        <div class="mt-3.5 bg-[#F5F0E8] border border-[#6B3FA0]/20 rounded-xl p-3.5">
+          <p class="text-[11px] uppercase tracking-wider font-bold text-[#6B3FA0] mb-1">
+            ✦ El Principio de Equilibrio por Contraste
+          </p>
+          <p class="text-[12px] text-[#2B2630] leading-relaxed">
+            En asesoría de imagen buscamos <strong>compensar visualmente</strong> en lugar de repetir la misma línea del rostro: si tu cara es redondeada o ancha, los accesorios verticales y con caída estilizan; si es alargada o rectangular, los diseños pegados al lóbulo o con volumen lateral aportan amplitud y dulzura.
+          </p>
+        </div>
+
+        <!-- Pie de página -->
+        <div class="mt-auto pt-3 flex items-center justify-between text-[10px] text-[#5C5463] border-t border-[#6B3FA0]/15">
+          <span>Capítulo 03 • Visagismo y Forma del Rostro</span>
+          <span class="font-semibold text-[#6B3FA0]">07</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PÁGINA 8: CAPÍTULO 3 — GUÍA DETALLADA DE AROS Y COLLARES POR ROSTRO
+    ========================================================== -->
+    <section id="cap3-guia-accesorios" class="ebook-page">
+      <div class="page-content">
+        <!-- Encabezado -->
+        <div class="flex items-center justify-between border-b border-[#6B3FA0]/20 pb-3 mb-4">
+          <span class="text-[10px] uppercase tracking-[0.22em] text-[#6B3FA0] font-semibold">Capítulo 03 • Elección Inteligente</span>
+          <span class="font-script text-xl text-[#6B3FA0]">Lilas Marias</span>
+        </div>
+
+        <h3 class="font-serif-editorial text-2xl sm:text-3xl font-bold text-[#2B2630] mb-1.5">
+          Guía Rápida: Qué accesorios elegir según tu rostro
+        </h3>
+        <p class="text-[12px] text-[#5C5463] leading-relaxed mb-3.5">
+          Combiná el largo de tus aros con el escote de tus collares para lograr una armonía completa en la zona superior de tu silueta:
+        </p>
+
+         <figure class="real-img-frame m-0">
+            <img
+              src="img/Guía de rostros y pendientes.png"
+              data-filename="visagismo_aros.jpeg"
+              alt="Guía de Visagismo: ¿Qué aros elegir según tu rostro?"
+              class="max-h-[144mm] w-auto object-contain"
+              onerror="manejarErrorImagen(this, 'img/visagismo_aros.jpeg')"
+            />
+            <figcaption class="text-[10px] text-[#5C5463] mt-1.5 font-medium text-center">
+              Guía práctica de largos y volúmenes ideales en aros • Lilas Marias
+            </figcaption>
+          </figure>
+
+        <!-- Grilla de 6 tipos de rostro -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4 text-[11.5px]">
+          <!-- 1. Rostro Redondo -->
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-xl p-3 shadow-sm">
+            <div class="flex items-center justify-between mb-1">
+              <h4 class="font-serif-editorial text-base font-bold text-[#6B3FA0]">1. Rostro Redondo</h4>
+              <span class="text-[10px] bg-[#F1E9FA] text-[#6B3FA0] px-2 py-0.5 rounded-full font-semibold">Estilizar</span>
+            </div>
+            <p class="text-[#2B2630] leading-snug mb-1">
+              <strong>Aros ideales:</strong> Borla mediana y borla larga, gotas estilizadas y diseños verticales que alarguen el cuello. <em>Evitar:</em> aros cortos sin caída o argollas muy anchas.
+            </p>
+            <p class="text-[#5C5463] leading-snug">
+              <strong>Collares:</strong> Cadenas medianas o largas en forma de “V” que rompan la redondez.
+            </p>
+          </div>
+
+          <!-- 2. Rostro Cuadrado -->
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-xl p-3 shadow-sm">
+            <div class="flex items-center justify-between mb-1">
+              <h4 class="font-serif-editorial text-base font-bold text-[#6B3FA0]">2. Rostro Cuadrado</h4>
+              <span class="text-[10px] bg-[#F1E9FA] text-[#6B3FA0] px-2 py-0.5 rounded-full font-semibold">Suavizar ángulos</span>
+            </div>
+            <p class="text-[#2B2630] leading-snug mb-1">
+              <strong>Aros ideales:</strong> Borla corta y mediana con movimiento orgánico, curvas suaves o flores texturadas que dulcifiquen la mandíbula. <em>Evitar:</em> líneas rígidas, geométricas o muy largas.
+            </p>
+            <p class="text-[#5C5463] leading-snug">
+              <strong>Collares:</strong> Gargantillas curvas o collares redondeados a la altura de la clavícula.
+            </p>
+          </div>
+
+          <!-- 3. Rostro Alargado / Rectangular -->
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-xl p-3 shadow-sm">
+            <div class="flex items-center justify-between mb-1">
+              <h4 class="font-serif-editorial text-base font-bold text-[#6B3FA0]">3. Rostro Alargado / Rectangular</h4>
+              <span class="text-[10px] bg-[#F1E9FA] text-[#6B3FA0] px-2 py-0.5 rounded-full font-semibold">Volumen lateral</span>
+            </div>
+            <p class="text-[#2B2630] leading-snug mb-1">
+              <strong>Aros ideales:</strong> Sin borla (solo flor protagonista) y borla corta que aporten amplitud horizontal a la altura de los pómulos. <em>Evitar:</em> borlas muy largas y finas.
+            </p>
+            <p class="text-[#5C5463] leading-snug">
+              <strong>Collares:</strong> Chokers o collares cortos pegados al cuello para acortar visualmente.
+            </p>
+          </div>
+
+          <!-- 4. Rostro Corazón / Triángulo Invertido -->
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-xl p-3 shadow-sm">
+            <div class="flex items-center justify-between mb-1">
+              <h4 class="font-serif-editorial text-base font-bold text-[#6B3FA0]">4. Rostro Corazón / Triángulo Inv.</h4>
+              <span class="text-[10px] bg-[#F1E9FA] text-[#6B3FA0] px-2 py-0.5 rounded-full font-semibold">Equilibrar mentón</span>
+            </div>
+            <p class="text-[#2B2630] leading-snug mb-1">
+              <strong>Aros ideales:</strong> Borla mediana y borla larga que ganen volumen hacia la parte inferior, compensando el mentón fino. <em>Evitar:</em> aros cortos sin volumen abajo.
+            </p>
+            <p class="text-[#5C5463] leading-snug">
+              <strong>Collares:</strong> Collares cortos redondeados o tipo princesa que suavicen el escote.
+            </p>
+          </div>
+
+          <!-- 5. Rostro Triangular (Pera) / Diamante -->
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-xl p-3 shadow-sm">
+            <div class="flex items-center justify-between mb-1">
+              <h4 class="font-serif-editorial text-base font-bold text-[#6B3FA0]">5. Rostro Triangular / Diamante</h4>
+              <span class="text-[10px] bg-[#F1E9FA] text-[#6B3FA0] px-2 py-0.5 rounded-full font-semibold">Atención arriba</span>
+            </div>
+            <p class="text-[#2B2630] leading-snug mb-1">
+              <strong>Aros ideales:</strong> Sin borla (solo flor en el lóbulo) o diseños cortos que lleven la mirada hacia la zona alta del rostro. <em>Evitar:</em> borlas anchas a la altura de la mandíbula.
+            </p>
+            <p class="text-[#5C5463] leading-snug">
+              <strong>Collares:</strong> Cadenas delicadas de largo medio que estilicen sin recargar la base.
+            </p>
+          </div>
+
+          <!-- 6. Rostro Ovalado -->
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-xl p-3 shadow-sm">
+            <div class="flex items-center justify-between mb-1">
+              <h4 class="font-serif-editorial text-base font-bold text-[#6B3FA0]">6. Rostro Ovalado</h4>
+              <span class="text-[10px] bg-[#E8F0E8] text-[#3F5C41] px-2 py-0.5 rounded-full font-semibold">Versatilidad total</span>
+            </div>
+            <p class="text-[#2B2630] leading-snug mb-1">
+              <strong>Aros ideales:</strong> ¡Todos los largos! Desde botones florales sin borla hasta borlas largas protagonistas, manteniendo siempre la proporción con tu estatura.
+            </p>
+            <p class="text-[#5C5463] leading-snug">
+              <strong>Collares:</strong> Libertad absoluta para jugar con superposiciones (layering) y distintos largos.
+            </p>
+          </div>
+        </div>
+
+        <!-- Regla de Oro de Visagismo -->
+        <div class="bg-gradient-to-r from-[#6B3FA0] to-[#8C62BF] text-white rounded-xl p-3.5 shadow-md">
+          <p class="text-[10px] uppercase tracking-[0.25em] text-[#F1E9FA] font-semibold mb-0.5">
+            ✦ Regla de Oro del Visagismo
+          </p>
+          <p class="font-serif-editorial text-base sm:text-lg leading-snug">
+            “Buscá el equilibrio por contraste: los rostros anchos piden largo y verticalidad; los rostros alargados piden volumen y presencia cerca del lóbulo.”
+          </p>
+        </div>
+
+        <!-- Pie de página -->
+        <div class="mt-auto pt-3 flex items-center justify-between text-[10px] text-[#5C5463] border-t border-[#6B3FA0]/15">
+          <span>Lilas Marias • Guía de Visagismo y Accesorios</span>
+          <span class="font-semibold text-[#6B3FA0]">08</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PÁGINA 9: CAPÍTULO 4 — BASE ESTRUCTURAL: LOS 3 SOMATOTIPOS
+    ========================================================== -->
+    <section id="cap4-somatotipos" class="ebook-page">
+      <div class="page-content">
+        <div class="flex items-center justify-between border-b border-[#6B3FA0]/20 pb-3 mb-4">
+          <span class="text-[10px] uppercase tracking-[0.22em] text-[#6B3FA0] font-semibold">Capítulo 04 • Estructura Corporal</span>
+          <span class="font-script text-xl text-[#6B3FA0]">Lilas Marias</span>
+        </div>
+
+        <h2 class="font-serif-editorial text-3xl font-bold text-[#2B2630] leading-tight mb-2">
+          La Base de tu Cuerpo: Los 3 Somatotipos
+        </h2>
+        <p class="text-[12.5px] text-[#5C5463] leading-relaxed mb-3.5">
+          Antes de analizar la silueta femenina y los cortes de ropa, es fundamental comprender tu <strong>estructura ósea y constitución natural</strong>. En asesoría de imagen partimos de tres biotipos físicos base (somatotipos) que determinan cómo se distribuye el volumen, la densidad ósea y las líneas naturales de tu cuerpo:
+        </p>
+
+        <figure class="real-img-frame mb-3.5">
+          <img
+            src="img/Infografía de tipos corporales femeninos.png"
+            data-filename="somatotipos.jpeg"
+            alt="Biotipos físicos base: Ectomorfo, Mesomorfo y Endomorfo"
+            class="max-h-[120mm] w-auto object-contain"
+            onerror="manejarErrorImagen(this, 'img/somatotipos.jpeg')"
+          />
+          <figcaption class="text-[10px] text-[#5C5463] mt-1.5 font-medium text-center">
+            Constitución ósea y distribución natural: Ectomorfo, Mesomorfo y Endomorfo
+          </figcaption>
+        </figure>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-3.5 text-[11.5px]">
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-xl p-3 shadow-sm flex flex-col">
+            <div class="flex items-center justify-between mb-1">
+              <h3 class="font-serif-editorial text-lg font-bold text-[#6B3FA0]">1. Ectomorfo</h3>
+              <span class="text-[9px] uppercase tracking-wider px-2 py-0.5 rounded-full bg-[#F1E9FA] text-[#6B3FA0] font-semibold">Lineal</span>
+            </div>
+            <p class="text-[#2B2630] leading-snug mb-1.5">
+              <strong>Estructura:</strong> Complexión delgada, extremidades largas, hombros y caderas estrechos y huesos finos.
+            </p>
+            <p class="text-[#5C5463] leading-snug mt-auto">
+              <strong>En el vestir:</strong> Le favorecen las capas, texturas con cuerpo, pliegues y cortes que aporten volumen visual.
+            </p>
+          </div>
+
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-xl p-3 shadow-sm flex flex-col">
+            <div class="flex items-center justify-between mb-1">
+              <h3 class="font-serif-editorial text-lg font-bold text-[#6B3FA0]">2. Mesomorfo</h3>
+              <span class="text-[9px] uppercase tracking-wider px-2 py-0.5 rounded-full bg-[#E8F0E8] text-[#3F5C41] font-semibold">Atlético</span>
+            </div>
+            <p class="text-[#2B2630] leading-snug mb-1.5">
+              <strong>Estructura:</strong> Constitución media y firme, hombros definidos, cintura proporcionada y facilidad para tonificar.
+            </p>
+            <p class="text-[#5C5463] leading-snug mt-auto">
+              <strong>En el vestir:</strong> Luce muy bien con prendas entalladas que acompañen sus líneas naturales sin rigidez excesiva.
+            </p>
+          </div>
+
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-xl p-3 shadow-sm flex flex-col">
+            <div class="flex items-center justify-between mb-1">
+              <h3 class="font-serif-editorial text-lg font-bold text-[#6B3FA0]">3. Endomorfo</h3>
+              <span class="text-[9px] uppercase tracking-wider px-2 py-0.5 rounded-full bg-[#FBF4EA] text-[#8A5A22] font-semibold">Curvy</span>
+            </div>
+            <p class="text-[#2B2630] leading-snug mb-1.5">
+              <strong>Estructura:</strong> Formas suaves y redondeadas, estructura ósea más amplia y tendencia a concentrar volumen en centro y caderas.
+            </p>
+            <p class="text-[#5C5463] leading-snug mt-auto">
+              <strong>En el vestir:</strong> Se potencia con telas con buena caída, escotes en “V” y cortes que estilicen verticalmente.
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-[#F5F0E8] border border-[#6B3FA0]/20 rounded-xl p-3">
+          <p class="text-[11.5px] text-[#2B2630] leading-relaxed">
+            <strong>Importante:</strong> Tu somatotipo describe tu base biológica, pero <strong>dos mujeres ectomorfas o endomorfas pueden tener distintas proporciones entre hombros, cintura y cadera</strong>. Por eso, en la siguiente página pasamos a las <strong>5 siluetas femeninas</strong> para vestir cada proporción con precisión.
+          </p>
+        </div>
+
+        <div class="mt-auto pt-3 flex items-center justify-between text-[10px] text-[#5C5463] border-t border-[#6B3FA0]/15">
+          <span>Capítulo 04 • Base Estructural y Somatotipos</span>
+          <span class="font-semibold text-[#6B3FA0]">09</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PÁGINA 10: CAPÍTULO 4 — LAS 5 SILUETAS FEMENINAS
+    ========================================================== -->
+    <section id="cap4-siluetas" class="ebook-page">
+      <div class="page-content">
+        <div class="flex items-center justify-between border-b border-[#6B3FA0]/20 pb-3 mb-3.5">
+          <span class="text-[10px] uppercase tracking-[0.22em] text-[#6B3FA0] font-semibold">Capítulo 04 • Morfología Femenina</span>
+          <span class="font-script text-xl text-[#6B3FA0]">Lilas Marias</span>
+        </div>
+
+        <h3 class="font-serif-editorial text-2xl sm:text-3xl font-bold text-[#2B2630] leading-tight mb-1.5">
+          Las 5 Siluetas Femeninas: Proporción
+        </h3>
+        <p class="text-[12px] text-[#5C5463] leading-relaxed mb-3">
+          Para identificar tu silueta, observá frente al espejo tres puntos clave: <strong>ancho de hombros, definición de cintura y amplitud de caderas</strong>. El objetivo no es cambiar tu cuerpo, sino crear equilibrio visual:
+        </p>
+
+        <figure class="real-img-frame mb-3.5">
+          <img
+            src="img/Guía visual de tipos de cuerpo femeninos.png"
+            data-filename="tipos_cuerpo.png"
+            alt="Guía visual de tipos de cuerpo femeninos: Rectángulo, Triángulo, Reloj de Arena, Triángulo Invertido y Oval"
+            class="max-h-[120mm] w-auto object-contain"
+            onerror="manejarErrorImagen(this, 'img/tipos_cuerpo.png')"
+          />
+          <figcaption class="text-[10px] text-[#5C5463] mt-1 font-medium text-center">
+            Comparativa de proporciones entre hombros, cintura y cadera • Lilas Marias
+          </figcaption>
+        </figure>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-[11px] mb-3">
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-lg p-2.5">
+            <p class="font-bold text-[#6B3FA0] mb-0.5">1. Rectángulo • Crear curvas</p>
+            <p class="text-[#2B2630] leading-snug">Cinturones, prendas cruzadas (wrap), blazers entallados, volados y pinzas que marquen la cintura.</p>
+          </div>
+
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-lg p-2.5">
+            <p class="font-bold text-[#6B3FA0] mb-0.5">2. Triángulo (Pera) • Destacar zona superior</p>
+            <p class="text-[#2B2630] leading-snug">Escotes barco o corazón, hombreras suaves, colores claros arriba y pantalones rectos u oscuros abajo.</p>
+          </div>
+
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-lg p-2.5">
+            <p class="font-bold text-[#6B3FA0] mb-0.5">3. Reloj de Arena • Acompañar la armonía</p>
+            <p class="text-[#2B2630] leading-snug">Prendas que sigan tu línea natural, tiro alto, vestidos entallados y tejidos fluidos sin sumar volumen extra.</p>
+          </div>
+
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-lg p-2.5">
+            <p class="font-bold text-[#6B3FA0] mb-0.5">4. Triángulo Invertido • Suavizar hombros</p>
+            <p class="text-[#2B2630] leading-snug">Escotes en “V” profundos, faldas evasé o plisadas, pantalones palazzo y estampados en la parte inferior.</p>
+          </div>
+
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-lg p-2.5 sm:col-span-2">
+            <p class="font-bold text-[#6B3FA0] mb-0.5">5. Oval (Manzana) • Estilizar y alargar el torso</p>
+            <p class="text-[#2B2630] leading-snug">Escotes en “V”, cortes imperio, terceras prendas abiertas (cardigans o blazers largos) y looks monocromáticos que creen líneas verticales.</p>
+          </div>
+        </div>
+
+        <div class="bg-gradient-to-r from-[#6B3FA0] to-[#8C62BF] text-white rounded-xl p-3 shadow-md">
+          <p class="text-[9.5px] uppercase tracking-[0.25em] text-[#F1E9FA] font-semibold mb-0.5">
+            ✦ Regla de Oro de la Silueta
+          </p>
+          <p class="font-serif-editorial text-sm sm:text-base leading-snug">
+            “Los colores claros, estampados y texturas aportan volumen donde los ubicás; los tonos oscuros, lisos y líneas verticales estilizan y alargan.”
+          </p>
+        </div>
+
+        <div class="mt-auto pt-2.5 flex items-center justify-between text-[10px] text-[#5C5463] border-t border-[#6B3FA0]/15">
+          <span>Lilas Marias • Guía de Biotipos Corporales y Siluetas</span>
+          <span class="font-semibold text-[#6B3FA0]">10</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PÁGINA 11: CAPÍTULO 5 — TIPOS DE CABELLO Y TEXTURA NATURAL
+    ========================================================== -->
+    <section id="cap5-cabello-base" class="ebook-page">
+      <div class="page-content">
+        <!-- Encabezado -->
+        <div class="flex items-center justify-between border-b border-[#6B3FA0]/20 pb-3 mb-4">
+          <span class="text-[10px] uppercase tracking-[0.22em] text-[#6B3FA0] font-semibold">Capítulo 05 • Textura & Marco Facial</span>
+          <span class="font-script text-xl text-[#6B3FA0]">Lilas Marias</span>
+        </div>
+
+        <h2 class="font-serif-editorial text-3xl font-bold text-[#2B2630] leading-tight mb-2">
+          Tipos de Cabello: Textura, Volumen y Armonía
+        </h2>
+        <p class="text-[12.5px] text-[#5C5463] leading-relaxed mb-3.5">
+          El cabello es el marco natural más visible de tu rostro y dialoga directamente con tu <strong>colorimetría</strong> (brillo y matiz del color), tu <strong>visagismo</strong> (volumen y caída alrededor de la cara) y tu <strong>silueta</strong>. Entender su textura natural te permite trabajar a favor de su movimiento en lugar de pelear contra él.
+        </p>
+
+        <!-- Infografía Real de Tipos de Cabello -->
+        <figure class="real-img-frame mb-3.5">
+          <img
+            src="img/Guía visual de tipos de cabello.png"
+            data-filename="tipos_cabello.png"
+            alt="Guía visual de tipos de cabello: Liso (Tipo 1), Liso Ondulado (Tipo 2), Ondulado (Tipo 2), Rizado (Tipo 3), Muy Rizado (Tipo 4) y Afro (Tipo 5-6)"
+            class="max-h-[96mm] w-auto object-contain"
+            onerror="manejarErrorImagen(this, 'img/tipos_cabello.png')"
+          />
+          <figcaption class="text-[10px] text-[#5C5463] mt-1 font-medium text-center">
+            Clasificación visual por forma de hebra, caída y volumen • Lilas Marias
+          </figcaption>
+        </figure>
+
+        <!-- Grilla de los tipos de cabello de la infografía -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-[11px] mb-3">
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-lg p-2.5">
+            <p class="font-bold text-[#6B3FA0] mb-0.5">Liso (Tipo 1) • Cabello recto</p>
+            <p class="text-[#2B2630] leading-snug">Suave, sin ondas y se desliza con facilidad. Refleja mucho brillo y deja ver con nitidez cortes limpios y la forma del rostro.</p>
+          </div>
+
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-lg p-2.5">
+            <p class="font-bold text-[#6B3FA0] mb-0.5">Liso Ondulado y Ondulado (Tipo 2) • Ondas en “S”</p>
+            <p class="text-[#2B2630] leading-snug">Desde una ligera ondulación en forma de “S” hasta ondas marcadas desde la raíz. Aporta movimiento natural y suavidad sin exceso de rigidez.</p>
+          </div>
+
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-lg p-2.5">
+            <p class="font-bold text-[#6B3FA0] mb-0.5">Rizado y Muy Rizado (Tipos 3 y 4) • Espirales y rulos</p>
+            <p class="text-[#2B2630] leading-snug">Rizos en espiral con más volumen (Tipo 3) o rizos muy apretados con gran volumen (Tipo 4). Aportan presencia, textura rica y dimensión.</p>
+          </div>
+
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-lg p-2.5">
+            <p class="font-bold text-[#6B3FA0] mb-0.5">Afro (Tipos 5-6) • Rizo afro</p>
+            <p class="text-[#2B2630] leading-snug">Rizos extremadamente apretados con máximo volumen. Estructura arquitectónica y escultural que enmarca el rostro con mucha personalidad.</p>
+          </div>
+        </div>
+
+        <div class="bg-[#F5F0E8] border border-[#6B3FA0]/20 rounded-xl p-3">
+          <p class="text-[11.5px] text-[#2B2630] leading-relaxed">
+            <strong>Clave de Asesoría:</strong> El volumen lateral o superior de tu cabello suma o resta peso visual alrededor de la cabeza. Por eso, siempre conviene pensarlo junto con <strong>el largo de tus aros y la forma de tu rostro</strong>.
+          </p>
+        </div>
+
+        <!-- Pie de página -->
+        <div class="mt-auto pt-3 flex items-center justify-between text-[10px] text-[#5C5463] border-t border-[#6B3FA0]/15">
+          <span>Capítulo 05 • Tipos de Cabello y Textura Natural</span>
+          <span class="font-semibold text-[#6B3FA0]">11</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PÁGINA 12: CAPÍTULO 5 — CABELLO, ACCESORIOS Y CUIDADO EN ARMONÍA
+    ========================================================== -->
+    <section id="cap5-cabello-armonia" class="ebook-page">
+      <div class="page-content">
+        <!-- Encabezado -->
+        <div class="flex items-center justify-between border-b border-[#6B3FA0]/20 pb-3 mb-4">
+          <span class="text-[10px] uppercase tracking-[0.22em] text-[#6B3FA0] font-semibold">Capítulo 05 • Estilo & Cuidado</span>
+          <span class="font-script text-xl text-[#6B3FA0]">Lilas Marias</span>
+        </div>
+
+        <h3 class="font-serif-editorial text-2xl sm:text-3xl font-bold text-[#2B2630] mb-1.5">
+          Cómo Integrar tu Cabello con Accesorios
+        </h3>
+        <p class="text-[12px] text-[#5C5463] leading-relaxed mb-4">
+          Un mismo par de aros o un mismo color de prenda puede verse equilibrado o recargado según cómo caiga y cuánta densidad tenga tu cabello ese día:
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mb-4 text-[11.5px]">
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-xl p-3.5 shadow-sm">
+            <h4 class="font-serif-editorial text-base font-bold text-[#6B3FA0] mb-1">Cabello Liso y Ondulado (Tipos 1 y 2)</h4>
+            <p class="text-[#2B2630] leading-snug mb-1.5">
+              Como el cabello suele caer pegado o con ondas suaves, los aros y collares quedan muy visibles. Es ideal para lucir tanto <strong>diseños delicados</strong> como <strong>borlas con caída</strong> según la forma del rostro.
+            </p>
+            <p class="text-[#5C5463] leading-snug">
+              <strong>Tip de volumen:</strong> Si es muy liso y fino, las capas suaves o un semirecogido con mechones sueltos dan frescura y movimiento.
+            </p>
+          </div>
+
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-xl p-3.5 shadow-sm">
+            <h4 class="font-serif-editorial text-base font-bold text-[#6B3FA0] mb-1">Cabello Rizado, Muy Rizado y Afro (Tipos 3, 4 y 5-6)</h4>
+            <p class="text-[#2B2630] leading-snug mb-1.5">
+              El volumen de los rizos ya aporta presencia alrededor del rostro. Elegí aros que no se pierdan entre los rulos ni compitan en exceso: <strong>borlas definidas, flores con textura o largos proporcionados</strong> lucen increíbles.
+            </p>
+            <p class="text-[#5C5463] leading-snug">
+              <strong>Tip de cuidado:</strong> Priorizá hidratación, definición y peinados que realcen tu forma natural sin aplastar la raíz.
+            </p>
+          </div>
+
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-xl p-3.5 shadow-sm">
+            <h4 class="font-serif-editorial text-base font-bold text-[#6B3FA0] mb-1">Cabello y Colorimetría Estacional</h4>
+            <p class="text-[#2B2630] leading-snug">
+              El reflejo de tu cabello (dorado, cobrizo, ceniza, castaño o negro) suma información a tu estación. Al elegir tinturas o baños de luz, buscá matices que respeten tu <strong>subtono cálido o frío</strong> para que la piel se vea luminosa y no apagada.
+            </p>
+          </div>
+
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-xl p-3.5 shadow-sm">
+            <h4 class="font-serif-editorial text-base font-bold text-[#6B3FA0] mb-1">Cabello y Silueta Corporal</h4>
+            <p class="text-[#2B2630] leading-snug">
+              Un cabello muy largo y voluminoso suma peso visual en la parte superior; un corte por encima del hombro o un recogido estilizado despeja el cuello y aligera la zona alta, ideal cuando querés equilibrar hombros o escote.
+            </p>
+          </div>
+        </div>
+
+        <!-- Cierre / Síntesis de la Guía -->
+        <div class="bg-[#F5F0E8] border border-[#6B3FA0]/20 rounded-xl p-4 mb-4">
+          <h4 class="font-serif-editorial text-lg font-bold text-[#2B2630] mb-1">
+            Tu Imagen como un Sistema en Armonía
+          </h4>
+          <p class="text-[12px] text-[#2B2630] leading-relaxed">
+            Subtono de piel, estación de color, forma de rostro, accesorios, silueta y tipo de cabello no funcionan por separado: <strong>se potencian entre sí</strong>. Cuando elegís desde tu esencia y no desde la presión de las tendencias, vestirte se vuelve simple, coherente y disfrutable todos los días.
+          </p>
+        </div>
+
+        <!-- Regla de Oro del Capítulo -->
+        <div class="bg-gradient-to-r from-[#6B3FA0] to-[#8C62BF] text-white rounded-xl p-3.5 shadow-md">
+          <p class="text-[10px] uppercase tracking-[0.25em] text-[#F1E9FA] font-semibold mb-0.5">
+            ✦ Regla de Oro del Cabello y la Imagen
+          </p>
+          <p class="font-serif-editorial text-base sm:text-lg leading-snug">
+            “Tu textura natural es parte de tu identidad: acompañala con buen cuidado, elegí accesorios que dialoguen con su volumen y dejá que tu brillo haga el resto.”
+          </p>
+        </div>
+
+        <!-- Pie de página -->
+        <div class="mt-auto pt-3 flex items-center justify-between text-[10px] text-[#5C5463] border-t border-[#6B3FA0]/15">
+          <span>Lilas Marias • Asesoría de Imagen Integral</span>
+          <span class="font-semibold text-[#6B3FA0]">12</span>
+        </div>
+      </div>
+    </section>
+
+     <!-- =========================================================
+         PÁGINA 13: CAPÍTULO 5 — PEINADOS SEGÚN ROSTRO Y TIPO DE CABELLO
+    ========================================================== -->
+    <section id="cap5-peinados-rostro-cabello" class="ebook-page">
+      <div class="page-content">
+        <!-- Encabezado -->
+        <div class="flex items-center justify-between border-b border-[#6B3FA0]/20 pb-3 mb-4">
+          <span class="text-[10px] uppercase tracking-[0.22em] text-[#6B3FA0] font-semibold">Capítulo 05 • Peinados & Proporción</span>
+          <span class="font-script text-xl text-[#6B3FA0]">Lilas Marias</span>
+        </div>
+
+        <h3 class="font-serif-editorial text-2xl sm:text-3xl font-bold text-[#2B2630] leading-tight mb-1.5">
+          Mejores Peinados Según Forma de Rostro y Tipo de Cabello
+        </h3>
+        <p class="text-[12px] text-[#5C5463] leading-relaxed mb-3.5">
+          Para elegir el peinado ideal, cruzá la <strong>forma de tu rostro</strong> (lo que querés estilizar, suavizar o equilibrar) con la <strong>textura natural de tu cabello</strong> (liso Tipo 1, ondulado Tipo 2, rizado/muy rizado Tipos 3-4 o afro Tipos 5-6) para que el corte y el recogido acompañen el movimiento real de la hebra.
+        </p>
+
+        <!-- 1. Peinados según Forma del Rostro -->
+        <div class="bg-[#F5F0E8] border border-[#6B3FA0]/20 rounded-xl p-3.5 mb-3.5">
+          <h4 class="font-serif-editorial text-lg font-bold text-[#6B3FA0] mb-2">
+            A. Según la Forma de tu Rostro
+          </h4>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-[11px]">
+            <div class="bg-[#FDFBF7] border border-[#6B3FA0]/15 rounded-lg p-2.5">
+              <p class="font-bold text-[#2B2630] mb-0.5">Rostro Redondo</p>
+              <p class="text-[#5C5463] leading-snug">
+                <strong>Ideales:</strong> Raya al costado, semirecogidos con altura suave en la coronilla, ondas largas o capas por debajo del mentón para alargar visualmente.
+              </p>
+            </div>
+
+            <div class="bg-[#FDFBF7] border border-[#6B3FA0]/15 rounded-lg p-2.5">
+              <p class="font-bold text-[#2B2630] mb-0.5">Rostro Cuadrado</p>
+              <p class="text-[#5C5463] leading-snug">
+                <strong>Ideales:</strong> Mechones suaves alrededor de la mandíbula, ondas abiertas, recogidos flojos con sueltos frontales y flequillos ligeros o asimétricos.
+              </p>
+            </div>
+
+            <div class="bg-[#FDFBF7] border border-[#6B3FA0]/15 rounded-lg p-2.5">
+              <p class="font-bold text-[#2B2630] mb-0.5">Rostro Alargado o Rectangular</p>
+              <p class="text-[#5C5463] leading-snug">
+                <strong>Ideales:</strong> Cortes a la altura de los hombros o clavícula, volumen lateral, flequillos rectos o cortina y coletas bajas con amplitud.
+              </p>
+            </div>
+
+            <div class="bg-[#FDFBF7] border border-[#6B3FA0]/15 rounded-lg p-2.5">
+              <p class="font-bold text-[#2B2630] mb-0.5">Rostro Corazón o Triángulo Invertido</p>
+              <p class="text-[#5C5463] leading-snug">
+                <strong>Ideales:</strong> Flequillos laterales suaves, ondas o rulos que den volumen hacia la zona media/baja y recogidos bajos que equilibren la frente.
+              </p>
+            </div>
+
+            <div class="bg-[#FDFBF7] border border-[#6B3FA0]/15 rounded-lg p-2.5">
+              <p class="font-bold text-[#2B2630] mb-0.5">Rostro Triangular (Pera) o Diamante</p>
+              <p class="text-[#5C5463] leading-snug">
+                <strong>Ideales:</strong> Volumen y movimiento en la parte superior y pómulos, recogidos altos o semirecogidos que despejen la zona alta del rostro.
+              </p>
+            </div>
+
+            <div class="bg-[#FDFBF7] border border-[#6B3FA0]/15 rounded-lg p-2.5">
+              <p class="font-bold text-[#2B2630] mb-0.5">Rostro Ovalado</p>
+              <p class="text-[#5C5463] leading-snug">
+                <strong>Ideales:</strong> Alta versatilidad: bob, melena larga, recogidos tirantes, rodetes altos o trenzas, cuidando siempre la armonía con cuello y estatura.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Peinados según Tipo de Cabello -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-3.5 text-[11px]">
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-xl p-3 shadow-sm">
+            <h4 class="font-serif-editorial text-base font-bold text-[#6B3FA0] mb-1">
+              Liso (Tipo 1)
+            </h4>
+            <p class="text-[#2B2630] leading-snug">
+              Destaca en cortes geométricos, bob pulido, coleta alta o baja prolija y semirecogidos con brillo. Si busca más cuerpo, las capas suaves o el cepillado con movimiento evitan que se vea plano.
+            </p>
+          </div>
+
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-xl p-3 shadow-sm">
+            <h4 class="font-serif-editorial text-base font-bold text-[#6B3FA0] mb-1">
+              Liso Ondulado y Ondulado (Tipo 2)
+            </h4>
+            <p class="text-[#2B2630] leading-snug">
+              Ideal para melenas en capas, ondas naturales, trenzas despeinadas, medias colas y recogidos suaves donde las ondas en “S” aporten fluidez sin perder forma.
+            </p>
+          </div>
+
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-xl p-3 shadow-sm">
+            <h4 class="font-serif-editorial text-base font-bold text-[#6B3FA0] mb-1">
+              Rizado y Muy Rizado (Tipos 3 y 4)
+            </h4>
+            <p class="text-[#2B2630] leading-snug">
+              Lucen muy favorecedores los cortes en capas redondeadas o escalonadas que definan el rizo, piñas o recogidos altos con rulos sueltos y peinados laterales que respeten el volumen natural.
+            </p>
+          </div>
+
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-xl p-3 shadow-sm">
+            <h4 class="font-serif-editorial text-base font-bold text-[#6B3FA0] mb-1">
+              Afro (Tipos 5-6)
+            </h4>
+            <p class="text-[#2B2630] leading-snug">
+              Favorecen las siluetas afro esculpidas y simétricas o asimétricas, puffs altos o laterales, trenzas pegadas/sueltas y twists que realzan la estructura natural y despejan las facciones.
+            </p>
+          </div>
+        </div>
+
+        <!-- Cierre Práctico -->
+        <div class="bg-gradient-to-r from-[#6B3FA0] to-[#8C62BF] text-white rounded-xl p-3.5 shadow-md">
+          <p class="text-[10px] uppercase tracking-[0.25em] text-[#F1E9FA] font-semibold mb-0.5">
+            ✦ Clave Final de Estilo
+          </p>
+          <p class="font-serif-editorial text-base sm:text-lg leading-snug">
+            “El mejor peinado es el que equilibra las líneas de tu rostro, respeta la textura real de tu cabello y te resulta cómodo de mantener en tu día a día.”
+          </p>
+        </div>
+
+        <!-- Pie de página -->
+        <div class="mt-auto pt-3 flex items-center justify-between text-[10px] text-[#5C5463] border-t border-[#6B3FA0]/15">
+          <span>Lilas Marias • Peinados, Visagismo y Textura Capilar</span>
+          <span class="font-semibold text-[#6B3FA0]">13</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PÁGINA 05: CAPÍTULO 3 — TEORÍA DEL COLOR Y CÓMO LEER TU ROSTRO
+    ========================================================== -->
+    <section id="cap3-teoria-color-primavera" class="ebook-page">
+      <div class="page-content">
+        <div class="flex items-center justify-between border-b border-[#6B3FA0]/20 pb-3 mb-3.5">
+          <span class="text-[10px] uppercase tracking-[0.22em] text-[#6B3FA0] font-semibold">Capítulo 03 • Teoría del Color aplicada a Primavera</span>
+          <span class="font-script text-xl text-[#6B3FA0]">Lilas Marias</span>
+        </div>
+
+        <h2 class="font-serif-editorial text-2xl sm:text-3xl font-bold text-[#2B2630] leading-tight mb-1.5">
+          Fundamentos de Colorimetría y Señales frente al Espejo
+        </h2>
+     <p class="text-[12px] text-[#5C5463] leading-relaxed mb-3">
+  El color es la impresión que produce en la retina la luz reflejada por los cuerpos. Comprender su construcción explica por qué los colores cálidos —aquellos con presencia de <strong>amarillo</strong> en su composición— realzan a la mujer Primavera.
+</p>
+
+<p class="text-[12px] text-[#5C5463] leading-relaxed mb-3">
+  El color forma parte de nuestra experiencia cotidiana. Está presente en la naturaleza, en los objetos y en todo aquello que percibimos visualmente. Aunque convivimos con él de manera permanente, comprender cómo se origina y cuáles son sus características nos permite utilizarlo de forma consciente.
+</p>
+
+<p class="text-[12px] text-[#5C5463] leading-relaxed mb-3">
+  <strong>La luz: el origen de nuestra percepción del color</strong>
+</p>
+
+<p class="text-[12px] text-[#5C5463] leading-relaxed mb-3">
+  Para comprender el color, primero debemos considerar la luz. La percepción cromática se produce cuando la luz llega a un objeto, interactúa con su superficie y una parte de esa radiación es reflejada hacia nuestros ojos. El sistema visual interpreta esa información y nuestro cerebro la reconoce como un determinado color.
+</p>
+
+<p class="text-[12px] text-[#5C5463] leading-relaxed mb-3">
+  Por este motivo, el color no es una característica que percibimos de manera aislada: depende de la iluminación, de las propiedades de los materiales y de las condiciones en las que observamos los objetos. Un mismo tono puede verse diferente según la luz que lo ilumine o los colores que tenga a su alrededor.
+</p>
+
+<p class="text-[12px] text-[#5C5463] leading-relaxed mb-3">
+  <strong>Los colores primarios, secundarios y terciarios</strong>
+</p>
+
+<p class="text-[12px] text-[#5C5463] leading-relaxed mb-3">
+  Los colores pueden organizarse a partir de diferentes modelos de clasificación. Uno de los más conocidos es el modelo tradicional, que utiliza el rojo, el amarillo y el azul como colores primarios. Se consideran primarios porque, dentro de este sistema, no se obtienen mediante la mezcla de otros colores.
+</p>
+
+<p class="text-[12px] text-[#5C5463] leading-relaxed mb-3">
+  A partir de la combinación de dos colores primarios en proporciones determinadas se obtienen los colores secundarios: naranja, verde y violeta. Cuando se mezcla un color primario con uno secundario cercano en el círculo cromático, aparecen los colores terciarios, que amplían las posibilidades de combinación.
+</p>
+
+<p class="text-[12px] text-[#5C5463] leading-relaxed mb-3">
+  Es importante tener en cuenta que existen distintos modelos para explicar y reproducir el color. En el sistema de luz utilizado por las pantallas, los colores primarios son rojo, verde y azul (RGB). En los sistemas de impresión se trabaja principalmente con cian, magenta, amarillo y negro (CMYK). Cada modelo responde a una forma diferente de producir y combinar colores.
+</p>
+
+<p class="text-[12px] text-[#5C5463] leading-relaxed mb-3">
+  <strong>El círculo cromático</strong>
+</p>
+
+<p class="text-[12px] text-[#5C5463] leading-relaxed mb-3">
+  El círculo cromático es una representación visual que organiza los colores según sus relaciones y permite comprender cómo se vinculan entre sí. Es una herramienta especialmente útil para identificar combinaciones, contrastes y armonías.
+</p>
+
+<p class="text-[12px] text-[#5C5463] leading-relaxed mb-3">
+  Entre las relaciones más conocidas se encuentran los colores complementarios, ubicados en posiciones opuestas dentro del círculo. Al combinarse generan un contraste marcado, ya que presentan diferencias cromáticas importantes. También pueden establecerse armonías entre colores próximos, que comparten características y producen combinaciones visualmente más suaves.
+</p>
+
+<p class="text-[12px] text-[#5C5463] leading-relaxed mb-3">
+  <strong>Temperatura del color: cálidos y fríos</strong>
+</p>
+
+<p class="text-[12px] text-[#5C5463] leading-relaxed mb-3">
+  Una de las formas de clasificar los colores es según su temperatura. Se denomina cálidos a aquellos que se relacionan visualmente con el sol, el fuego y otras sensaciones de calidez. En este grupo encontramos principalmente los amarillos, naranjas y rojos.
+</p>
+
+<p class="text-[12px] text-[#5C5463] leading-relaxed mb-3">
+  Los colores fríos, en cambio, suelen asociarse con el agua, el hielo y los paisajes naturales. Entre ellos se encuentran los azules, verdes y violetas. Esta clasificación es una referencia general: la temperatura percibida también depende de la composición de cada tono y de los colores con los que se lo compara.
+</p>
+
+<p class="text-[12px] text-[#5C5463] leading-relaxed mb-3">
+  En colorimetría personal, la temperatura es una característica fundamental para analizar la relación entre los colores y la apariencia de una persona. Permite observar qué tonos acompañan mejor la temperatura natural de la piel y cómo interactúan con el rostro.
+</p>
+
+<p class="text-[12px] text-[#5C5463] leading-relaxed mb-3">
+  <strong>La luminosidad: colores claros y oscuros</strong>
+</p>
+
+<p class="text-[12px] text-[#5C5463] leading-relaxed mb-3">
+  La luminosidad es la cualidad que permite distinguir si un color se percibe más claro o más oscuro. Al incorporar blanco, un color aumenta su claridad; al incorporar negro, disminuye su luminosidad y se vuelve más oscuro.
+</p>
+
+<p class="text-[12px] text-[#5C5463] leading-relaxed mb-3">
+  Esta característica tiene un papel importante en la percepción visual. Los colores claros suelen generar una sensación de mayor liviandad y luminosidad, mientras que los oscuros pueden aportar profundidad, peso visual y contraste.
+</p>
+
+<p class="text-[12px] text-[#5C5463] leading-relaxed mb-3">
+  En el análisis de colorimetría personal, observar la luminosidad permite identificar si una persona se ve más favorecida por tonos claros, medios u oscuros, y cómo influye esa elección en la armonía general del rostro.
+</p>
+
+<p class="text-[12px] text-[#5C5463] leading-relaxed mb-3">
+  <strong>Los colores neutros</strong>
+</p>
+
+<p class="text-[12px] text-[#5C5463] leading-relaxed mb-3">
+  Los colores neutros ocupan un lugar importante en la organización del vestuario y en la construcción de combinaciones cromáticas. Entre los más conocidos se encuentran el blanco, el negro, los grises, los beige y los marrones.
+</p>
+
+<p class="text-[12px] text-[#5C5463] leading-relaxed mb-3">
+  Aunque suelen considerarse colores fáciles de combinar, no todos los neutros producen el mismo efecto ni resultan igualmente adecuados para todas las personas. Algunos presentan una tendencia cálida y otros una tendencia fría. Por eso, también es importante analizar su temperatura y luminosidad al momento de elegirlos.
+</p>
+
+<p class="text-[12px] text-[#5C5463] leading-relaxed mb-3">
+  <strong>El color como herramienta de expresión</strong>
+</p>
+
+<p class="text-[12px] text-[#5C5463] leading-relaxed mb-3">
+  Además de sus características físicas y perceptivas, el color tiene una dimensión expresiva y comunicacional. Puede transmitir sensaciones, generar asociaciones y modificar la manera en que percibimos una imagen. Su interpretación también está influida por factores culturales, personales y contextuales.
+</p>
+
+<p class="text-[12px] text-[#5C5463] leading-relaxed mb-3">
+  En indumentaria, accesorios e imagen personal, elegir un color implica mucho más que seleccionar un tono que nos guste. Cada elección participa en la construcción de una imagen y puede generar diferentes efectos visuales según su relación con los demás elementos.
+</p>
+
+<p class="text-[12px] text-[#5C5463] leading-relaxed mb-3">
+  <strong>La importancia del color en la colorimetría personal</strong>
+</p>
+
+<p class="text-[12px] text-[#5C5463] leading-relaxed mb-3">
+  Comprender las características del color permite analizar cómo interactúan los distintos tonos con la apariencia de cada persona. La temperatura, la luminosidad y la intensidad son dimensiones que ayudan a reconocer qué colores generan una relación armónica con la piel, los ojos y el cabello.
+</p>
+
+<p class="text-[12px] text-[#5C5463] leading-relaxed mb-3">
+  La colorimetría personal utiliza estos conocimientos como punto de partida para identificar una paleta de colores que acompañe las características naturales de cada individuo. No se trata de establecer reglas rígidas ni de limitar las elecciones, sino de ofrecer herramientas para comprender el efecto de los colores y utilizarlos de manera intencional.
+</p>
+
+    <p><strong>Conocer el color es aprender a utilizarlo como un recurso de expresión, identidad y comunicación.</strong></p>
+</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-[11px] mb-3">
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-lg p-2.5">
+            <p class="font-bold text-[#6B3FA0] mb-0.5">Primarios, Secundarios y Terciarios</p>
+            <p class="text-[#2B2630] leading-snug">
+              <strong>Primarios:</strong> amarillo, rojo y azul (base sin mezclas). <strong>Secundarios:</strong> naranja, violeta y verde. <strong>Terciarios:</strong> unión de un primario y un secundario.
+            </p>
+          </div>
+
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-lg p-2.5">
+            <p class="font-bold text-[#6B3FA0] mb-0.5">Cálidos vs. Fríos (Rojos y Verdes)</p>
+            <p class="text-[#2B2630] leading-snug">
+              Los <strong>cálidos</strong> llevan amarillo (amarillo, naranja, marrón, dorado, cobre). Un <strong>rojo</strong> con más naranja o un <strong>verde</strong> con más amarillo son cálidos; con más azul o violeta, son fríos.
+            </p>
+          </div>
+        </div>
+
+        <figure class="real-img-frame mb-3">
+          <img
+            src="img/circulo_cromatico.png"
+            data-filename="circulo_cromatico_colorimetria.png"
+            alt="Círculo cromático de colorimetría"
+            class="max-h-[120mm] w-auto object-contain"
+            onerror="manejarErrorImagen(this, 'img/circulo_cromatico_colorimetria.png')"
+          />
+          <figcaption class="text-[10px] text-[#5C5463] mt-1 font-medium text-center">
+            Círculo cromático • Observá cómo los tonos con base amarilla y luminosa dialogan con Primavera
+          </figcaption>
+        </figure>
+
+        <!-- Cuadro comparativo: Color Adecuado vs. Inadecuado -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-[11px]">
+          <div class="bg-[#F5F0E8] border border-[#5F7A61]/40 rounded-lg p-2.5">
+            <p class="font-bold text-[#3F5C41] mb-1">✓ Sabrás que un color es ADECUADO cuando:</p>
+            <ul class="space-y-0.5 text-[#2B2630] leading-snug list-disc pl-4">
+              <li>Relucís y te ves resplandeciente.</li>
+              <li>Tu rostro parece iluminado y la piel luce más suave y joven.</li>
+              <li>Se minimizan imperfecciones y se realza el color de tus ojos.</li>
+            </ul>
+          </div>
+
+          <div class="bg-[#FDFBF7] border border-[#E07A5F]/40 rounded-lg p-2.5">
+            <p class="font-bold text-[#A85219] mb-1">✕ Sabrás que un color es INADECUADO cuando:</p>
+            <ul class="space-y-0.5 text-[#2B2630] leading-snug list-disc pl-4">
+              <li>Percibís sombras oscuras o te suma años.</li>
+              <li>Se enfatizan líneas de expresión o se endurecen tus rasgos.</li>
+              <li>No te sentís segura con lo que llevás puesto.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="mt-auto pt-3 flex items-center justify-between text-[10px] text-[#5C5463] border-t border-[#6B3FA0]/15">
+          <span>Capítulo 03 • Teoría del Color aplicada a Primavera</span>
+          <span class="font-semibold text-[#6B3FA0]">05</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PÁGINA 06: CAPÍTULO 4 — COMBINACIÓN DE COLORES EN PRIMAVERA
+    ========================================================== -->
+    <section id="cap4-combinacion-color-primavera" class="ebook-page">
+      <div class="page-content">
+        <div class="flex items-center justify-between border-b border-[#6B3FA0]/20 pb-3 mb-3.5">
+          <span class="text-[10px] uppercase tracking-[0.22em] text-[#6B3FA0] font-semibold">Capítulo 04 • Combinación de Colores</span>
+          <span class="font-script text-xl text-[#6B3FA0]">Lilas Marias</span>
+        </div>
+
+        <h3 class="font-serif-editorial text-2xl sm:text-3xl font-bold text-[#2B2630] leading-tight mb-1.5">
+          Cómo Combinar Colores sin Perder Luminosidad
+        </h3>
+        <p class="text-[12px] text-[#5C5463] leading-relaxed mb-3">
+          Combinar prendas con intención permite crear conjuntos armónicos. En <strong>Primavera</strong>, priorizá las combinaciones de <strong>tonos cálidos</strong>, los neutros suaves o cremosos y los contrastes luminosos, evitando combinaciones apagadas o excesivamente oscuras cerca del rostro:
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-[11px] mb-3">
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-lg p-2.5">
+            <p class="font-bold text-[#6B3FA0] mb-0.5">Blanco, Negro, Marrón, Gris, Azul y Verde</p>
+            <p class="text-[#2B2630] leading-snug">
+              El <strong>blanco</strong> evita juntarse con claros muy pastel o amarillos/verdes muy pálidos si pierde contraste; el <strong>negro</strong> no conviene mezclarlo con marrones o azules muy oscuros ni distintos negros entre sí; el <strong>marrón</strong> y el <strong>verde</strong> lucen mejor en su propia gama o con tierras/arena; <strong>gris</strong> y <strong>azul</strong> son versátiles con moderación.
+            </p>
+          </div>
+
+           <figure class="real-img-frame mb-3">
+          <img
+            src="img/blanco.png"
+            data-filename="circulo_cromatico_colorimetria.png"
+            alt="Círculo cromático de colorimetría"
+            class="max-h-[120mm] w-auto object-contain"
+            onerror="manejarErrorImagen(this, 'img/circulo_cromatico_colorimetria.png')"
+          />
+        
+        </figure>
+
+            <figure class="real-img-frame mb-3">
+          <img
+            src="img/negro.png"
+            data-filename="circulo_cromatico_colorimetria.png"
+            alt="Círculo cromático de colorimetría"
+            class="max-h-[120mm] w-auto object-contain"
+            onerror="manejarErrorImagen(this, 'img/circulo_cromatico_colorimetria.png')"
+          />
+        
+        </figure>
+
+        </figure>
+
+            <figure class="real-img-frame mb-3">
+          <img
+            src="img/marron.png"
+            data-filename="circulo_cromatico_colorimetria.png"
+            alt="Círculo cromático de colorimetría"
+            class="max-h-[120mm] w-auto object-contain"
+            onerror="manejarErrorImagen(this, 'img/circulo_cromatico_colorimetria.png')"
+          />
+        
+        </figure>
+
+        </figure>
+
+          
+          <figure class="real-img-frame mb-3">
+          <img
+            src="img/gris.png"
+            data-filename="circulo_cromatico_colorimetria.png"
+            alt="Círculo cromático de colorimetría"
+            class="max-h-[120mm] w-auto object-contain"
+            onerror="manejarErrorImagen(this, 'img/circulo_cromatico_colorimetria.png')"
+          />
+        
+        </figure>
+
+          <figure class="real-img-frame mb-3">
+          <img
+            src="img/azul.png"
+            data-filename="circulo_cromatico_colorimetria.png"
+            alt="Círculo cromático de colorimetría"
+            class="max-h-[120mm] w-auto object-contain"
+            onerror="manejarErrorImagen(this, 'img/circulo_cromatico_colorimetria.png')"
+          />
+        
+        </figure>
+
+         <figure class="real-img-frame mb-3">
+          <img
+            src="img/verdeseco.png"
+            data-filename="circulo_cromatico_colorimetria.png"
+            alt="Círculo cromático de colorimetría"
+            class="max-h-[120mm] w-auto object-contain"
+            onerror="manejarErrorImagen(this, 'img/circulo_cromatico_colorimetria.png')"
+          />
+        
+        </figure>
+
+          <div class="bg-[#FDFBF7] border border-[#6B3FA0]/20 rounded-lg p-2.5">
+            <p class="font-bold text-[#6B3FA0] mb-0.5">Complementarios y Armonía Térmica</p>
+            <p class="text-[#2B2630] leading-snug">
+              <strong>Complementarios:</strong> violeta + amarillo, azul + naranja, verde + rojo (jugá con la intensidad para que no compitan con tu piel). <strong>Tonos cálidos:</strong> beige, amarillo, naranja, coral, rojo y bordó combinados con arenas, tierras, marrones o denim claro.
+            </p>
+          </div>
+        </div>
+
+        <figure class="real-img-frame mb-3">
+          <img
+            src="img/calidos.png"
+            data-filename="combinaciones_tonos_calidos.png"
+            alt="Combinaciones de tonos cálidos: beige, amarillo, naranja, coral, rojo y bordó"
+            class="max-h-[78mm] w-auto object-contain"
+            onerror="manejarErrorImagen(this, 'img/combinaciones_tonos_calidos.png')"
+          />
+          <figcaption class="text-[10px] text-[#5C5463] mt-1 font-medium text-center">
+            Ejemplos de combinaciones con tonos cálidos (beige, amarillo, naranja, coral, rojo y bordó)
+          </figcaption>
+        </figure>
+
+         <figure class="real-img-frame mb-3">
+          <img
+            src="img/frios.png"
+            data-filename="combinaciones_tonos_calidos.png"
+            alt="Combinaciones de tonos frios: rosas, fucsias, violetas, celestes, aquas y azules"
+            class="max-h-[78mm] w-auto object-contain"
+            onerror="manejarErrorImagen(this, 'img/combinaciones_tonos_calidos.png')"
+          />
+           <figcaption class="text-[10px] text-[#5C5463] mt-1 font-medium text-center">
+            Ejemplos de combinaciones con tonos cálidos (rosas, fucsias, violetas, celestes, aquas y azules)
+          </figcaption>
+         
+        </figure>
+
+         <figure class="real-img-frame mb-3">
+          <img
+            src="img/complementarios.png"
+            data-filename="combinaciones_tonos_calidos.png"
+            alt="Combinaciones de tonos frios: rosas, fucsias, violetas, celestes, aquas y azules"
+            class="max-h-[78mm] w-auto object-contain"
+            onerror="manejarErrorImagen(this, 'img/combinaciones_tonos_calidos.png')"
+          />
+         
+        </figure>
+
+        <div class="bg-[#F5F0E8] border border-[#6B3FA0]/20 rounded-xl p-3 text-[11px]">
+          <p class="font-bold text-[#6B3FA0] mb-0.5">Análisis de Coloración Personal (Piel, Cabello y Ojos)</p>
+          <p class="text-[#2B2630] leading-snug">
+            La armonía personal surge de la interacción entre <strong>color de piel, cabello y ojos</strong> en las cuatro estaciones (Primavera, Verano, Otoño e Invierno) —sin depender de tu fecha de nacimiento ni de tu estación favorita del año—. Las pieles con base dorada o cálida se apagan o se ven amarillentas con tonos fríos, mientras que las bases azuladas se ven descoloridas con tonos cálidos.
+          </p>
+        </div>
+
+        <div class="mt-auto pt-3 flex items-center justify-between text-[10px] text-[#5C5463] border-t border-[#6B3FA0]/15">
+          <span>Capítulo 04 • Combinación de Colores en Primavera</span>
+          <span class="font-semibold text-[#6B3FA0]">06</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PÁGINA 07: ESPACIO PREPARADO PARA PRÓXIMAS SECCIONES PRIMAVERA
+    ========================================================== -->
+    <section id="proximas-secciones" class="ebook-page">
+      <div class="page-content">
+        <div class="flex items-center justify-between border-b border-[#6B3FA0]/20 pb-3 mb-4">
+          <span class="text-[10px] uppercase tracking-[0.22em] text-[#6B3FA0] font-semibold">En Construcción • Biotipo Primavera</span>
+          <span class="font-script text-xl text-[#6B3FA0]">Lilas Marias</span>
+        </div>
+
+        <h2 class="font-serif-editorial text-3xl font-bold text-[#2B2630] leading-tight mb-2">
+          Próximas Secciones del Ebook Primavera
+        </h2>
+        <p class="text-[12.5px] text-[#5C5463] leading-relaxed mb-4">
+          Esta base ya está lista con tu estilo, tipografías, descarga a PDF y carga local de fotos. Contame qué vamos agregando a continuación para el biotipo Primavera (subestaciones, combinaciones de prendas, maquillaje/cabello, silueta o accesorios):
+        </p>
+
+        <div class="bg-[#F5F0E8] border border-[#6B3FA0]/20 rounded-xl p-4 space-y-2.5 text-[12px]">
+          <p class="font-semibold text-[#6B3FA0]">Lista de trabajo para este ebook:</p>
+          <p class="text-[#2B2630]">• Subtipos de Primavera (Clara / Brillante / Cálida) si querés detallarlos.</p>
+          <p class="text-[#2B2630]">• Combinaciones de looks, estampas y neutros ideales para Primavera.</p>
+          <p class="text-[#2B2630]">• Accesorios, cabello, silueta o tests que quieras sumar con tus imágenes.</p>
+        </div>
+
+        <div class="mt-auto pt-3 flex items-center justify-between text-[10px] text-[#5C5463] border-t border-[#6B3FA0]/15">
+          <span>Biotipo Primavera • Lilas Marias</span>
+          <span class="font-semibold text-[#6B3FA0]">07</span>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+
+  <script>
+    // 1. Exportar / Imprimir a PDF
+    function descargarPDF() {
+      const toast = document.getElementById('pdfToast');
+      toast.classList.remove('hidden');
+      setTimeout(() => {
+        window.print();
+      }, 350);
+    }
+
+    function cerrarToast() {
+      document.getElementById('pdfToast').classList.add('hidden');
+    }
+
+    // 2. Previsualizador instantáneo de archivos locales sin editar código
+    function cargarImagenesLocales(event) {
+      const files = Array.from(event.target.files || []);
+      if (!files.length) return;
+
+      const allImgs = document.querySelectorAll('img[data-filename]');
+      let cargadas = 0;
+
+      files.forEach(file => {
+        const nombreArchivo = file.name.toLowerCase();
+        allImgs.forEach(img => {
+          const esperado = img.dataset.filename.toLowerCase();
+          // Coincidencia exacta o flexible (ej. "otoño.jpeg" -> "otono.jpeg", "subtono pulseras_2.jpeg" -> "subtono_pulseras.jpeg")
+          const coincide =
+            nombreArchivo === esperado ||
+            (esperado === 'otono.jpeg' && (nombreArchivo.includes('otoño') || nombreArchivo.includes('otono'))) ||
+            (esperado === 'subtono_pulseras.jpeg' && nombreArchivo.includes('pulseras')) ||
+            (esperado === 'subtonos.jpeg' && nombreArchivo.includes('subtonos') && !nombreArchivo.includes('pulseras')) ||
+            (esperado === 'cartilla_colorimetria.jpeg' && (nombreArchivo.includes('cartilla') || nombreArchivo.includes('4srydt'))) ||
+            (esperado === 'lilas_marias_logo_transparente.jpg' && nombreArchivo.includes('logo')) ||
+            (esperado === 'primavera.jpeg' && nombreArchivo.includes('primavera')) ||
+            (esperado === 'verano.jpeg' && nombreArchivo.includes('verano')) ||
+            (esperado === 'invierno.jpeg' && nombreArchivo.includes('invierno'));
+
+          if (coincide) {
+            const reader = new FileReader();
+            reader.onload = function(e) {
+              img.dataset.fallbackApplied = "";
+              img.src = e.target.result;
+            };
+            reader.readAsDataURL(file);
+            cargadas++;
+          }
+        });
+      });
+
+      const uploadToast = document.getElementById('uploadToast');
+      const uploadToastText = document.getElementById('uploadToastText');
+      uploadToastText.textContent = cargadas > 0
+        ? `¡Listo! Se cargaron ${cargadas} imagen(es) real(es) en la vista previa del ebook.`
+        : `Seleccionaste ${files.length} archivo(s). Asegurate de que sus nombres coincidan (ej: primavera.jpeg, verano.jpeg, otono.jpeg, invierno.jpeg, subtonos.jpeg).`;
+      uploadToast.classList.remove('hidden');
+    }
+
+    // 4. Lógica interactiva de la Checklist de Subtonos
+    const checkboxes = document.querySelectorAll('.subtono-check');
+    const textoResultado = document.getElementById('textoResultado');
+
+    checkboxes.forEach(cb => {
+      cb.addEventListener('change', actualizarDiagnostico);
+    });
+
+    function actualizarDiagnostico() {
+      let conteo = { calido: 0, neutro: 0, frio: 0 };
+      checkboxes.forEach(cb => {
+        if (cb.checked) {
+          conteo[cb.dataset.type]++;
+        }
+      });
+
+      const total = conteo.calido + conteo.neutro + conteo.frio;
+      if (total === 0) {
+        textoResultado.textContent = "Seleccioná tus opciones arriba para descubrir tu tendencia";
+        return;
+      }
+
+      if (conteo.calido > conteo.frio && conteo.calido >= conteo.neutro) {
+        textoResultado.textContent = "Subtono CÁLIDO (Alineado con Primavera / Otoño)";
+      } else if (conteo.frio > conteo.calido && conteo.frio >= conteo.neutro) {
+        textoResultado.textContent = "Subtono FRÍO (Alineado con Verano / Invierno)";
+      } else {
+        textoResultado.textContent = "Subtono NEUTRO (Versatilidad entre oro rosa, oro y plata)";
+      }
+    }
+
+    function limpiarChecklist() {
+      checkboxes.forEach(cb => cb.checked = false);
+      actualizarDiagnostico();
+    }
+
+ // 5. Cálculo de Silueta Corporal a partir de Hombros, Cintura y Cadera
+    function calcularSiluetaPorMedidas() {
+      const h = parseFloat(document.getElementById('medHombros').value);
+      const c = parseFloat(document.getElementById('medCintura').value);
+      const cad = parseFloat(document.getElementById('medCadera').value);
+
+      const textoEl = document.getElementById('textoSiluetaResultado');
+      const detalleEl = document.getElementById('detalleSiluetaResultado');
+
+      if (!h || !c || !cad || h <= 0 || c <= 0 || cad <= 0) {
+        textoEl.textContent = "Ingresá tus medidas de hombros, cintura y cadera para ver la relación entre ellas.";
+        detalleEl.textContent = "Regla orientativa: diferencia menor a 5 cm entre hombros y cadera indica equilibrio vertical o reloj de arena; diferencia de 5 cm o más a favor de cadera sugiere Triángulo (Pera) y a favor de hombros, Triángulo Invertido.";
+        return;
+      }
+
+      const difHombroCadera = h - cad; // Positivo = hombros más anchos; Negativo = cadera más ancha
+      const difRelojHombro = h - c;
+      const difRelojCadera = cad - c;
+      const anchoExtremos = Math.max(h, cad);
+
+      let silueta = "";
+      let explicacion = "";
+
+      // Evaluar si cintura iguala o supera a hombros y cadera (tendencia Oval)
+      if (c >= h && c >= cad) {
+        silueta = "Tendencia a Silueta OVAL (Manzana)";
+        explicacion = `Cintura (${c} cm) igual o mayor que hombros (${h} cm) y cadera (${cad} cm). Conviene priorizar líneas verticales, escotes en “V” y terceras prendas abiertas.`;
+      } else if (Math.abs(difHombroCadera) < 5 && difRelojHombro >= 18 && difRelojCadera >= 18) {
+        silueta = "Tendencia a RELOJ DE ARENA";
+        explicacion = `Hombros (${h} cm) y cadera (${cad} cm) equilibrados (diferencia de ${Math.abs(difHombroCadera).toFixed(1)} cm) con cintura bien definida (${c} cm).`;
+      } else if (difHombroCadera <= -5) {
+        silueta = "Tendencia a TRIÁNGULO (Pera)";
+        explicacion = `La cadera (${cad} cm) supera en ${Math.abs(difHombroCadera).toFixed(1)} cm a los hombros (${h} cm). Ideal dar luz o volumen en la parte superior y mantener fluidez abajo.`;
+      } else if (difHombroCadera >= 5) {
+        silueta = "Tendencia a TRIÁNGULO INVERTIDO";
+        explicacion = `Los hombros (${h} cm) superan en ${difHombroCadera.toFixed(1)} cm a la cadera (${cad} cm). Ideal suavizar hombros y aportar volumen o movimiento en la zona inferior.`;
+      } else if (difRelojHombro < 18 && difRelojCadera < 18 && anchoExtremos > c) {
+        silueta = "Tendencia a RECTÁNGULO";
+        explicacion = `Hombros (${h} cm), cintura (${c} cm) y cadera (${cad} cm) muestran proporciones bastante lineales (diferencia de cintura respecto a extremos menor a 18 cm). Ideal marcar cintura o crear curvas visuales.`;
+      } else {
+        silueta = "Proporción Mixta / Intermedia";
+        explicacion = `Hombros: ${h} cm • Cintura: ${c} cm • Cadera: ${cad} cm. Observá qué zona querés equilibrar visualmente según la prenda y la caída de la tela.`;
+      }
+
+      textoEl.textContent = silueta;
+      detalleEl.textContent = explicacion;
+    }
+
+    function limpiarMedidasCuerpo() {
+      document.getElementById('medHombros').value = '';
+      document.getElementById('medCintura').value = '';
+      document.getElementById('medCadera').value = '';
+      calcularSiluetaPorMedidas();
+    }
+
+    // 6. Cálculo de Forma de Rostro a partir de Largo, Frente, Pómulos y Mandíbula
+    function calcularRostroPorMedidas() {
+      const largo = parseFloat(document.getElementById('medLargoRostro').value);
+      const frente = parseFloat(document.getElementById('medFrente').value);
+      const pomulos = parseFloat(document.getElementById('medPomulos').value);
+      const mandibula = parseFloat(document.getElementById('medMandibula').value);
+
+      const textoEl = document.getElementById('textoRostroResultado');
+      const detalleEl = document.getElementById('detalleRostroResultado');
+
+      if (!largo || !frente || !pomulos || !mandibula || largo <= 0 || frente <= 0 || pomulos <= 0 || mandibula <= 0) {
+        textoEl.textContent = "Completá las medidas de largo, frente, pómulos y mandíbula para orientar la forma de tu rostro.";
+        detalleEl.textContent = "Relación orientativa: cuando el largo supera al ancho mayor en más de 1.5x, tiende a Alargado/Rectangular; cuando largo y ancho son cercanos, tiende a Redondo o Cuadrado.";
+        return;
+      }
+
+      const anchoMax = Math.max(frente, pomulos, mandibula);
+      const ratioLargoAncho = largo / anchoMax;
+      const difFrenteMandibula = frente - mandibula;
+
+      let forma = "";
+      let detalle = "";
+
+      if (pomulos > frente + 0.6 && pomulos > mandibula + 0.6) {
+        forma = "Tendencia a Rostro DIAMANTE";
+        detalle = `Pómulos (${pomulos} cm) destacados por encima de frente (${frente} cm) y mandíbula (${mandibula} cm). Ideal equilibrar frente y mentón sin endurecer laterales.`;
+      } else if (frente > pomulos + 0.5 && frente > mandibula + 0.8) {
+        forma = "Tendencia a Rostro CORAZÓN / TRIÁNGULO INVERTIDO";
+        detalle = `Frente más ancha (${frente} cm) que pómulos (${pomulos} cm) y mandíbula (${mandibula} cm). Favorecen aros con volumen medio/bajo para compensar el mentón.`;
+      } else if (ratioLargoAncho >= 1.45) {
+        if (Math.abs(difFrenteMandibula) <= 1.0 && mandibula >= pomulos * 0.85) {
+          forma = "Tendencia a Rostro RECTANGULAR";
+          detalle = `Largo (${largo} cm) marcadamente mayor que el ancho (${anchoMax} cm) con frente y mandíbula de ancho similar. Favorece volumen lateral y cortes suaves.`;
+        } else {
+          forma = "Tendencia a Rostro ALARGADO / OVALADO ESTILIZADO";
+          detalle = `Relación largo/ancho de ${ratioLargoAncho.toFixed(2)}. Si los rasgos y mandíbula son suaves, tiende a Ovalado; si se acentúa la verticalidad, a Alargado.`;
+        }
+      } else if (ratioLargoAncho < 1.22) {
+        forma = "Tendencia a Rostro REDONDO o CUADRADO";
+        detalle = `Largo (${largo} cm) y ancho máximo (${anchoMax} cm) son cercanos (relación ${ratioLargoAncho.toFixed(2)}). Observá en el espejo si tu mandíbula es curva (Redondo) o angulosa (Cuadrado).`;
+      } else {
+        forma = "Tendencia a Rostro OVALADO";
+        detalle = `Largo (${largo} cm) superior al ancho mayor (${anchoMax} cm) con proporciones armónicas (relación ${ratioLargoAncho.toFixed(2)}). Alta versatilidad en aros y escotes.`;
+      }
+
+      textoEl.textContent = forma;
+      detalleEl.textContent = detalle;
+    }
+
+    function limpiarMedidasRostro() {
+      document.getElementById('medLargoRostro').value = '';
+      document.getElementById('medFrente').value = '';
+      document.getElementById('medPomulos').value = '';
+      document.getElementById('medMandibula').value = '';
+      calcularRostroPorMedidas();
+    }
+
+     // 7. Test Interactivo de Estación Colorimétrica (Primavera, Verano, Otoño, Invierno)
+    function calcularEstacionTest() {
+      const respuestas = [
+        document.getElementById('estSubtono').value,
+        document.getElementById('estCabello').value,
+        document.getElementById('estOjos').value,
+        document.getElementById('estPecasContraste').value
+      ].filter(Boolean);
+
+      const textoEl = document.getElementById('textoEstacionResultado');
+      const detalleEl = document.getElementById('detalleEstacionResultado');
+
+      if (respuestas.length === 0) {
+        textoEl.textContent = "Seleccioná tus características en los 4 campos para descubrir tu estación predominante.";
+        detalleEl.textContent = "Recordá que las estaciones cálidas (Primavera y Otoño) armonizan con oro y tonos cálidos; las frías (Verano e Invierno), con plata y tonos fríos.";
+        return;
+      }
+
+      const puntajes = {
+        primavera: 0,
+        verano: 0,
+        otono: 0,
+        invierno: 0
+      };
+
+      // Dar un ligero peso adicional al subtono de piel (clave en colorimetría)
+      const subtonoVal = document.getElementById('estSubtono').value;
+      if (subtonoVal && puntajes[subtonoVal] !== undefined) {
+        puntajes[subtonoVal] += 1;
+      }
+
+      respuestas.forEach(est => {
+        if (puntajes[est] !== undefined) {
+          puntajes[est] += 1;
+        }
+      });
+
+      const infoEstaciones = {
+        primavera: {
+          titulo: "Tendencia a Estación PRIMAVERA (Cálida • Brillante • Luminosa)",
+          desc: "Tu piel, reflejos y contrastes suaves piden colores vivos y luminosos como coral, salmón, melocotón, dorado, turquesa y verde manzana, realzados con joyería en oro."
+        },
+        verano: {
+          titulo: "Tendencia a Estación VERANO (Fría • Suave • Empolvada)",
+          desc: "Tus rasgos armonizan con tonos fríos de baja o media saturación como rosa pastel, lavanda, celeste, malva, gris perla y burdeos suave, acompañados de plata."
+        },
+        otono: {
+          titulo: "Tendencia a Estación OTOÑO (Cálida • Profunda • Terrosa)",
+          desc: "Tu riqueza cromática destaca con colores cálidos y profundos como terracota, verde oliva, mostaza, marrón chocolate, canela y caqui, junto a oro y bronce."
+        },
+        invierno: {
+          titulo: "Tendencia a Estación INVIERNO (Fría • Intensa • Contrastante)",
+          desc: "Tu contraste natural resalta con colores puros, intensos o muy contrastantes como negro, blanco óptico, fucsia, rojo rubí, azul eléctrico y esmeralda, con plata o platino."
+        }
+      };
+
+      const ordenadas = Object.entries(puntajes).sort((a, b) => b[1] - a[1]);
+      const [ganadora, maxPuntos] = ordenadas[0];
+      const empatadas = ordenadas.filter(([, pts]) => pts === maxPuntos).map(([clave]) => clave);
+
+      if (empatadas.length > 1) {
+        const nombresEmpate = empatadas.map(k => k.charAt(0).toUpperCase() + k.slice(1)).join(" y ");
+        textoEl.textContent = `Resultado mixto entre ${nombresEmpate} (${respuestas.length}/4 rasgos completados)`;
+        detalleEl.textContent = `Tenés características compartidas entre ${nombresEmpate}. Observá en tu abanico de color qué gama ilumina más tu rostro sin maquillaje y con luz natural.`;
+      } else {
+        textoEl.textContent = `${infoEstaciones[ganadora].titulo} (${respuestas.length}/4 rasgos completados)`;
+        detalleEl.textContent = infoEstaciones[ganadora].desc;
+      }
+    }
+
+    function limpiarTestEstacion() {
+      document.getElementById('estSubtono').value = '';
+      document.getElementById('estCabello').value = '';
+      document.getElementById('estOjos').value = '';
+      document.getElementById('estPecasContraste').value = '';
+      calcularEstacionTest();
+    }
+
+  </script>
+</body>
+</html>

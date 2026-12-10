@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Próximamente 2027 | Lilas Marías</title>
+
+  <link rel="icon" href="assets/img/adorno-hojas-1.ico" type="image/x-icon" />
+<link rel="shortcut icon" href="assets/img/adorno-hojas-1.ico" type="image/x-icon" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="page-proximamente">
+
+  <header class="site-header site-header--solid">
+    <nav class="navbar" aria-label="Navegación principal">
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links-left">
+        <li><a href="index.html#inicio">Inicio</a></li>
+        <li><a href="index.html#nosotras">Nosotras</a></li>
+
+        <li class="nav-dropdown">
+          <a href="index.html#servicios" class="dropdown-trigger">Servicios ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="colorimetria.html">Colorimetría</a></li>
+            <li><a href="proximamente.html">Asesoramiento de imagen personal</a></li>
+            <li><a href="proximamente.html">Asesoramiento de imagen corporativa</a></li>
+            <li><a href="proximamente.html">Diseño</a></li>
+            <!-- <li><a href="proximamente.html">Branding</a></li> -->
+          </ul>
+        </li>
+
+        <li class="nav-dropdown">
+          <a href="index.html#productos" class="dropdown-trigger">Productos ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="index.html#productos-digitales">Productos digitales</a></li>
+            <li><a href="index.html#accesorios">Accesorios</a></li>
+            <li><a href="index.html#deco">Deco</a></li>
+            <li><a href="index.html#diseno">Diseño</a></li>
+            <li><a href="index.html#indumentaria">Indumentaria</a></li>
+          </ul>
+        </li>
+
+        <li><a href="colorimetria.html">Colorimetría</a></li>
+      </ul>
+
+      <div class="nav-link-right">
+        <a href="index.html#contactanos" class="nav-contact">Contactanos</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="proximamente-main">
+    <img
+      src="assets/img/adorno-lila-1.png"
+      alt=""
+      aria-hidden="true"
+      class="botanical-decor botanical-decor--xl pos-edge-top-left rot-right-25"
+    />
+    <img
+      src="assets/img/adorno-hojas-1.png"
+      alt=""
+      aria-hidden="true"
+      class="botanical-decor botanical-decor--lg pos-edge-bottom-right rot-left-20"
+    />
+
+    <section class="proximamente-card" aria-labelledby="titulo-proximamente">
+      <p class="proximamente-eyebrow">Lilas Marías · Novedades 2027</p>
+      <h1 id="titulo-proximamente" class="proximamente-titulo">Próximamente en 2027</h1>
+
+      <p class="proximamente-texto">
+        Estamos preparando con mucho amor y dedicación nuestras nuevas propuestas personalizadas
+        para acompañarte todavía más de cerca.
+      </p>
+
+      <ul class="proximamente-lista" aria-label="Servicios que se suman en 2027">
+        <li>Asesoramiento de imagen personal</li>
+        <li>Asesoramiento de imagen corporativa</li>
+        <li>Diseño de piezas y espacios</li>
+        <li>Branding</li>
+      </ul>
+
+      <p class="proximamente-nota">
+        Mientras tanto, ya podés explorar nuestra guía de <strong>Colorimetría</strong>, nuestros <strong>Accesorios</strong> o
+        escribirnos si querés que te avisemos apenas abramos agenda.
+      </p>
+
+      <div class="proximamente-acciones">
+        <a href="index.html#inicio" class="btn-cta">Volver al inicio</a>
+        <a href="index.html#contactanos" class="btn-cta btn-cta--outline">Quiero que me avisen</a>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const navLeft = document.querySelector('.nav-links-left');
+
+    if (toggle && navLeft) {
+      toggle.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const expanded = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', !expanded);
+        navLeft.classList.toggle('active');
+      });
+    }
+
+    const dropdowns = document.querySelectorAll('.nav-dropdown');
+
+    dropdowns.forEach((dropdown) => {
+      const trigger = dropdown.querySelector('.dropdown-trigger');
+      trigger.addEventListener('click', (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        const isOpen = dropdown.classList.contains('is-open');
+        dropdowns.forEach((d) => d.classList.remove('is-open'));
+        if (!isOpen) dropdown.classList.add('is-open');
+      });
+    });
+
+    document.addEventListener('click', () => {
+      dropdowns.forEach((d) => d.classList.remove('is-open'));
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        dropdowns.forEach((d) => d.classList.remove('is-open'));
+      }
+    });
+  </script>
+</body>
+</html>
